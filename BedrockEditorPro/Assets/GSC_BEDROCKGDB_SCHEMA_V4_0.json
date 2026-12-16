@@ -1,5 +1,5 @@
 {
-	"dateExported": "2026-12-16T15:59:31",
+	"dateExported": "2026-12-16T16:17:24",
 	"datasetType": "DEWorkspace",
 	"catalogPath": "C:\\Users\\ghuotvez\\OneDrive - NRCan RNCan\\Geological Data Flow\\GSC_Data_Models\\BedrockDataModel\\New File Geodatabase.gdb",
 	"name": "New File Geodatabase.gdb",
@@ -7435,7 +7435,45 @@
 								"precision": 0,
 								"scale": 0,
 								"required": true,
-								"editable": false
+								"editable": false,
+								"aliasName": "Shape_Length"
+							},
+							{
+								"name": "IS_OVERPRINT",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 5,
+								"precision": 0,
+								"scale": 0,
+								"domain": {
+									"domainName": "OverprintLevel_DID",
+									"fieldType": "esriFieldTypeString",
+									"mergePolicy": "esriMPTDefaultValue",
+									"splitPolicy": "esriSPTDuplicate",
+									"description": "Overprint Levels",
+									"codedValues": [
+										{
+											"name": "Level 1",
+											"code": "OP1"
+										},
+										{
+											"name": "Level 2",
+											"code": "OP2"
+										},
+										{
+											"name": "Level 3",
+											"code": "OP3"
+										},
+										{
+											"name": "Level 4",
+											"code": "OP4"
+										},
+										{
+											"name": "Level 5",
+											"code": "OP5"
+										}
+									]
+								}
 							}
 						]
 					},
@@ -8576,6 +8614,14 @@
 								"scale": 0,
 								"required": true,
 								"editable": false
+							},
+							{
+								"name": "GEOEVENT_ID",
+								"type": "esriFieldTypeInteger",
+								"isNullable": true,
+								"length": 4,
+								"precision": 0,
+								"scale": 0
 							}
 						]
 					},
@@ -8923,6 +8969,43 @@
 								"editable": false,
 								"aliasName": "Edit Date",
 								"modelName": "EDITDATE"
+							},
+							{
+								"name": "IS_OVERPRINT",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 5,
+								"precision": 0,
+								"scale": 0,
+								"domain": {
+									"domainName": "OverprintLevel_DID",
+									"fieldType": "esriFieldTypeString",
+									"mergePolicy": "esriMPTDefaultValue",
+									"splitPolicy": "esriSPTDuplicate",
+									"description": "Overprint Levels",
+									"codedValues": [
+										{
+											"name": "Level 1",
+											"code": "OP1"
+										},
+										{
+											"name": "Level 2",
+											"code": "OP2"
+										},
+										{
+											"name": "Level 3",
+											"code": "OP3"
+										},
+										{
+											"name": "Level 4",
+											"code": "OP4"
+										},
+										{
+											"name": "Level 5",
+											"code": "OP5"
+										}
+									]
+								}
 							}
 						]
 					},
