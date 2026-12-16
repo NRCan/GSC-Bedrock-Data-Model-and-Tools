@@ -1,5 +1,5 @@
 {
-	"dateExported": "2026-02-09T10:21:39",
+	"dateExported": "2026-12-16T15:59:31",
 	"datasetType": "DEWorkspace",
 	"catalogPath": "C:\\Users\\ghuotvez\\OneDrive - NRCan RNCan\\Geological Data Flow\\GSC_Data_Models\\BedrockDataModel\\New File Geodatabase.gdb",
 	"name": "New File Geodatabase.gdb",
@@ -3322,7 +3322,7 @@
 						"name": "M_ACTIVITYNAME",
 						"type": "esriFieldTypeString",
 						"isNullable": false,
-						"length": 255,
+						"length": 500,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Main_Activity Name",
@@ -3362,7 +3362,7 @@
 						"name": "DESCRIPTION",
 						"type": "esriFieldTypeString",
 						"isNullable": true,
-						"length": 255,
+						"length": 500,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Description",
@@ -3500,1507 +3500,9 @@
 						"modelName": "System-maintained ObjectID"
 					},
 					{
-						"name": "MD_LANGUAGE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 8,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "MD Language",
-						"modelName": "MD_LANGUAGE",
-						"defaultValue": "en; CAN",
-						"domain": {
-							"domainName": "Language_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Language",
-							"codedValues": [
-								{
-									"name": "english canadian",
-									"code": "en; CAN"
-								},
-								{
-									"name": "francais canadien",
-									"code": "fra; CAN"
-								}
-							]
-						}
-					},
-					{
-						"name": "CHARACTERSET",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Character Set",
-						"modelName": "CHARACTERSET",
-						"defaultValue": "utf8",
-						"domain": {
-							"domainName": "Char_set_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Character set",
-							"codedValues": [
-								{
-									"name": "utf-8",
-									"code": "utf8"
-								}
-							]
-						}
-					},
-					{
-						"name": "HIERARCHYLEVEL",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 20,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Hierarchy Level",
-						"modelName": "HIERARCHYLEVEL",
-						"domain": {
-							"domainName": "Hierar_lv_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Hierarchical level",
-							"codedValues": []
-						}
-					},
-					{
-						"name": "MD_CONTACT",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 8,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "MD Contact",
-						"modelName": "MD_CONTACT"
-					},
-					{
-						"name": "MD_CONTACTROLE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "MD Contact Role",
-						"modelName": "MD_CONTACTROLE",
-						"domain": {
-							"domainName": "MD_ContactRole_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Contact role",
-							"codedValues": [
-								{
-									"name": "resource provider",
-									"code": "resourceProvider"
-								},
-								{
-									"name": "custodian",
-									"code": "custodian"
-								},
-								{
-									"name": "owner",
-									"code": "owner"
-								},
-								{
-									"name": "user",
-									"code": "user"
-								},
-								{
-									"name": "distributor",
-									"code": "distributor"
-								},
-								{
-									"name": "originator",
-									"code": "originator"
-								},
-								{
-									"name": "point of contact",
-									"code": "pointOfcontact"
-								},
-								{
-									"name": "principal investigator",
-									"code": "principalInvestigator"
-								},
-								{
-									"name": "processor",
-									"code": "processor"
-								},
-								{
-									"name": "publisher",
-									"code": "publisher"
-								},
-								{
-									"name": "author",
-									"code": "author"
-								},
-								{
-									"name": "collaborator",
-									"code": "collaborator"
-								},
-								{
-									"name": "editor",
-									"code": "editor"
-								},
-								{
-									"name": "mediator",
-									"code": "mediator"
-								},
-								{
-									"name": "rights Holder",
-									"code": "rightsHolder"
-								}
-							]
-						}
-					},
-					{
-						"name": "MD_DATESTAMP",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 10,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "MD Date Stamp",
-						"modelName": "MD_DATESTAMP"
-					},
-					{
-						"name": "MD_DATETYPE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "MD Date Type",
-						"modelName": "MD_DATETYPE",
-						"defaultValue": "creation",
-						"domain": {
-							"domainName": "DateType_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Date type",
-							"codedValues": [
-								{
-									"name": "creation",
-									"code": "creation"
-								},
-								{
-									"name": "adopted",
-									"code": "adopted"
-								},
-								{
-									"name": "deprecated",
-									"code": "deprecated"
-								},
-								{
-									"name": "in force",
-									"code": "inForce"
-								},
-								{
-									"name": "not available",
-									"code": "notAvailable"
-								},
-								{
-									"name": "publication",
-									"code": "publication"
-								},
-								{
-									"name": "revision",
-									"code": "revision"
-								},
-								{
-									"name": "superseded",
-									"code": "superseded"
-								}
-							]
-						}
-					},
-					{
-						"name": "MD_STDNAME",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 2000,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "MD STD Name",
-						"modelName": "MD_STDNAME",
-						"defaultValue": "NAP",
-						"domain": {
-							"domainName": "MD_stdName_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Metadata standard name",
-							"codedValues": [
-								{
-									"name": "North American Profile of ISO19115:2003",
-									"code": "NAP"
-								}
-							]
-						}
-					},
-					{
-						"name": "MD_STDVERSION",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 20,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "MD STD Version",
-						"modelName": "MD_STDVERSION",
-						"defaultValue": "1.2.1",
-						"domain": {
-							"domainName": "MD_stdVersion_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Metadata standard version",
-							"codedValues": [
-								{
-									"name": "Version 1.2.1",
-									"code": "1.2.1"
-								}
-							]
-						}
-					},
-					{
-						"name": "TITLE_FR",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 2000,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Titre",
-						"modelName": "TITLE_FR"
-					},
-					{
-						"name": "TITLE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 2000,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Title",
-						"modelName": "TITLE"
-					},
-					{
-						"name": "CITATION_DATE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 10,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Citation Date",
-						"modelName": "CITATION_DATE"
-					},
-					{
-						"name": "CITATION_DATE_TYPE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Citation Date Type",
-						"modelName": "CITATION_DATE_TYPE",
-						"domain": {
-							"domainName": "DateType_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Date type",
-							"codedValues": [
-								{
-									"name": "creation",
-									"code": "creation"
-								},
-								{
-									"name": "adopted",
-									"code": "adopted"
-								},
-								{
-									"name": "deprecated",
-									"code": "deprecated"
-								},
-								{
-									"name": "in force",
-									"code": "inForce"
-								},
-								{
-									"name": "not available",
-									"code": "notAvailable"
-								},
-								{
-									"name": "publication",
-									"code": "publication"
-								},
-								{
-									"name": "revision",
-									"code": "revision"
-								},
-								{
-									"name": "superseded",
-									"code": "superseded"
-								}
-							]
-						}
-					},
-					{
-						"name": "CITATION_CONTACT",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 8,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Citation Contact",
-						"modelName": "CITATION_CONTACT"
-					},
-					{
-						"name": "CONTACT_ROLE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Contact Role",
-						"modelName": "CONTACT_ROLE",
-						"domain": {
-							"domainName": "MD_ContactRole_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Contact role",
-							"codedValues": [
-								{
-									"name": "resource provider",
-									"code": "resourceProvider"
-								},
-								{
-									"name": "custodian",
-									"code": "custodian"
-								},
-								{
-									"name": "owner",
-									"code": "owner"
-								},
-								{
-									"name": "user",
-									"code": "user"
-								},
-								{
-									"name": "distributor",
-									"code": "distributor"
-								},
-								{
-									"name": "originator",
-									"code": "originator"
-								},
-								{
-									"name": "point of contact",
-									"code": "pointOfcontact"
-								},
-								{
-									"name": "principal investigator",
-									"code": "principalInvestigator"
-								},
-								{
-									"name": "processor",
-									"code": "processor"
-								},
-								{
-									"name": "publisher",
-									"code": "publisher"
-								},
-								{
-									"name": "author",
-									"code": "author"
-								},
-								{
-									"name": "collaborator",
-									"code": "collaborator"
-								},
-								{
-									"name": "editor",
-									"code": "editor"
-								},
-								{
-									"name": "mediator",
-									"code": "mediator"
-								},
-								{
-									"name": "rights Holder",
-									"code": "rightsHolder"
-								}
-							]
-						}
-					},
-					{
-						"name": "PRESENTATION_FORM",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Presentation Form",
-						"modelName": "PRESENTATION_FORM",
-						"domain": {
-							"domainName": "PresentationForm_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Dataset presentation form",
-							"codedValues": [
-								{
-									"name": "map digital",
-									"code": "mapdigital"
-								},
-								{
-									"name": "map hardcopy",
-									"code": "mapHardcopy"
-								},
-								{
-									"name": "image digital",
-									"code": "imageDigital"
-								},
-								{
-									"name": "image hardcopy",
-									"code": "imageHardcopy"
-								},
-								{
-									"name": "model digital",
-									"code": "modelDigital"
-								},
-								{
-									"name": "model hardcopy",
-									"code": "modelHardcopy"
-								},
-								{
-									"name": "document digital",
-									"code": "documentDigital"
-								},
-								{
-									"name": "document hardcopy",
-									"code": "documentHardcopy"
-								},
-								{
-									"name": "profile digital",
-									"code": "profileDigital"
-								},
-								{
-									"name": "profile hardcopy",
-									"code": "profileHardcopy"
-								},
-								{
-									"name": "table digital",
-									"code": "tableDigital"
-								},
-								{
-									"name": "table hardcopy",
-									"code": "tableHardcopy"
-								},
-								{
-									"name": "video digital",
-									"code": "videoDigital"
-								},
-								{
-									"name": "video hardcopy",
-									"code": "videoHardcopy"
-								},
-								{
-									"name": "audio digital",
-									"code": "audioDigital"
-								},
-								{
-									"name": "audio hardcopy",
-									"code": "audioHardcopy"
-								},
-								{
-									"name": "multimedia digital",
-									"code": "multimediaDigital"
-								},
-								{
-									"name": "multimedia hardcopy",
-									"code": "multimediaHardcopy"
-								},
-								{
-									"name": "diagram digital",
-									"code": "diagramDigital"
-								},
-								{
-									"name": "diagram hardcopy",
-									"code": "diagramHardcopy"
-								}
-							]
-						}
-					},
-					{
-						"name": "ABSTRACT_FR",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 2000,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Résumé",
-						"modelName": "ABSTRACT_FR"
-					},
-					{
-						"name": "ABSTRACT",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 2000,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Abstract",
-						"modelName": "ABSTRACT"
-					},
-					{
-						"name": "PURPOSE_FR",
-						"type": "esriFieldTypeString",
-						"isNullable": true,
-						"length": 2000,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "But",
-						"modelName": "PURPOSE_FR"
-					},
-					{
-						"name": "PURPOSE",
-						"type": "esriFieldTypeString",
-						"isNullable": true,
-						"length": 2000,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Purpose",
-						"modelName": "PURPOSE"
-					},
-					{
-						"name": "DATASET_STATUS",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Dataset Status",
-						"modelName": "DATASET_STATUS",
-						"domain": {
-							"domainName": "DatasetStatus_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Dataset status",
-							"codedValues": [
-								{
-									"name": "completed",
-									"code": "completed"
-								},
-								{
-									"name": "proposed",
-									"code": "proposed"
-								},
-								{
-									"name": "required",
-									"code": "required"
-								},
-								{
-									"name": "historical archive",
-									"code": "historicalArchive"
-								},
-								{
-									"name": "obsolete",
-									"code": "obsolete"
-								},
-								{
-									"name": "planned",
-									"code": "planned"
-								},
-								{
-									"name": "under development",
-									"code": "underDevelopment"
-								},
-								{
-									"name": "on going",
-									"code": "onGoing"
-								}
-							]
-						}
-					},
-					{
-						"name": "CONSTRAINT_FR",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 2000,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Contrainte",
-						"modelName": "CONSTRAINT_FR",
-						"domain": {
-							"domainName": "Constraint_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Publication constraint",
-							"codedValues": [
-								{
-									"name": "Droits d’auteur: Les données fournies dans ce jeu de données sont sous les droits d’auteur de Sa Majesté la Reine du chef du Canada, 2013. Avertissement: Bien que tous les efforts ont été faits pour s’assurer que le contenu de ce jeu de données soit aussi",
-									"code": "DroitAuteur"
-								},
-								{
-									"name": "Copyright: The data provided in these dataset are under copyright of Her Majesty the Queen in Right of Canada, 2013. Disclaimer: Although every attempt has been made to ensure that the contents of this dataset are as accurate as possible, the data are pro",
-									"code": "Copyright"
-								}
-							]
-						}
-					},
-					{
-						"name": "CONSTRAINT_EN",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 2000,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Constraint",
-						"modelName": "CONSTRAINT_EN",
-						"domain": {
-							"domainName": "Constraint_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Publication constraint",
-							"codedValues": [
-								{
-									"name": "Droits d’auteur: Les données fournies dans ce jeu de données sont sous les droits d’auteur de Sa Majesté la Reine du chef du Canada, 2013. Avertissement: Bien que tous les efforts ont été faits pour s’assurer que le contenu de ce jeu de données soit aussi",
-									"code": "DroitAuteur"
-								},
-								{
-									"name": "Copyright: The data provided in these dataset are under copyright of Her Majesty the Queen in Right of Canada, 2013. Disclaimer: Although every attempt has been made to ensure that the contents of this dataset are as accurate as possible, the data are pro",
-									"code": "Copyright"
-								}
-							]
-						}
-					},
-					{
-						"name": "SPATIAL_TYPE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Spatial Representation",
-						"modelName": "SPATIAL_TYPE",
-						"domain": {
-							"domainName": "SpatialType_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Dataset spatial type",
-							"codedValues": [
-								{
-									"name": "vector",
-									"code": "vector"
-								},
-								{
-									"name": "grid",
-									"code": "grid"
-								},
-								{
-									"name": "text and table",
-									"code": "textTable"
-								},
-								{
-									"name": "tin",
-									"code": "tin"
-								},
-								{
-									"name": "stereo model",
-									"code": "stereoModel"
-								},
-								{
-									"name": "video",
-									"code": "video"
-								},
-								{
-									"name": "vector and grid",
-									"code": "vector||grid"
-								},
-								{
-									"name": "vector and tin",
-									"code": "vector||tin"
-								},
-								{
-									"name": "grid and tin",
-									"code": "grid||tin"
-								}
-							]
-						}
-					},
-					{
-						"name": "RESOLUTION",
-						"type": "esriFieldTypeSingle",
-						"isNullable": false,
-						"length": 4,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Resolution",
-						"modelName": "RESOLUTION"
-					},
-					{
-						"name": "SCALE",
-						"type": "esriFieldTypeInteger",
-						"isNullable": false,
-						"length": 4,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Scale",
-						"modelName": "SCALE"
-					},
-					{
-						"name": "DATASET_LANGUAGE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 8,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Dataset Language",
-						"modelName": "DATASET_LANGUAGE",
-						"defaultValue": "en; CAN",
-						"domain": {
-							"domainName": "Language_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Language",
-							"codedValues": [
-								{
-									"name": "english canadian",
-									"code": "en; CAN"
-								},
-								{
-									"name": "francais canadien",
-									"code": "fra; CAN"
-								}
-							]
-						}
-					},
-					{
-						"name": "TOPIC",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Topic",
-						"modelName": "TOPIC",
-						"domain": {
-							"domainName": "Topic_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Dataset topic",
-							"codedValues": [
-								{
-									"name": "biota",
-									"code": "biota"
-								},
-								{
-									"name": "boundaries",
-									"code": "boundaries"
-								},
-								{
-									"name": "climatology meterology atmosphere",
-									"code": "climatologyMeterologyAtmosphere"
-								},
-								{
-									"name": "economy",
-									"code": "economy"
-								},
-								{
-									"name": "elevations",
-									"code": "elevations"
-								},
-								{
-									"name": "environment",
-									"code": "environment"
-								},
-								{
-									"name": "farming",
-									"code": "farming"
-								},
-								{
-									"name": "geoscientific information",
-									"code": "geoscientificInformation"
-								},
-								{
-									"name": "health",
-									"code": "health"
-								},
-								{
-									"name": "imagery base maps earth cover",
-									"code": "imageryBaseMapsEarthCover"
-								},
-								{
-									"name": "inland waters",
-									"code": "inlandWaters"
-								},
-								{
-									"name": "intelligence military",
-									"code": "intelligenceMilitary"
-								},
-								{
-									"name": "location",
-									"code": "location"
-								},
-								{
-									"name": "oceans",
-									"code": "oceans"
-								},
-								{
-									"name": "planning cadastre",
-									"code": "planningCadastre"
-								},
-								{
-									"name": "society",
-									"code": "society"
-								},
-								{
-									"name": "structure",
-									"code": "structure"
-								},
-								{
-									"name": "transportation",
-									"code": "transportation"
-								},
-								{
-									"name": "utilities communication",
-									"code": "utilitiesCommunication"
-								}
-							]
-						}
-					},
-					{
-						"name": "WEST",
-						"type": "esriFieldTypeSingle",
-						"isNullable": false,
-						"length": 4,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "West",
-						"modelName": "WEST"
-					},
-					{
-						"name": "EAST",
-						"type": "esriFieldTypeSingle",
-						"isNullable": false,
-						"length": 4,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "East",
-						"modelName": "EAST"
-					},
-					{
-						"name": "NORTH",
-						"type": "esriFieldTypeSingle",
-						"isNullable": false,
-						"length": 4,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "North",
-						"modelName": "NORTH"
-					},
-					{
-						"name": "SOUTH",
-						"type": "esriFieldTypeSingle",
-						"isNullable": false,
-						"length": 4,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "South",
-						"modelName": "SOUTH"
-					},
-					{
-						"name": "SRS",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Spatial Reference System",
-						"modelName": "SRS",
-						"domain": {
-							"domainName": "SRS_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Dataset projection",
-							"codedValues": [
-								{
-									"name": "WGS 84 - World",
-									"code": "WGS 84 - World"
-								},
-								{
-									"name": "NAD83 / UTM zone 7N",
-									"code": "NAD83 / UTM zone 7N"
-								},
-								{
-									"name": "NAD83 / UTM zone 8N",
-									"code": "NAD83 / UTM zone 8N"
-								},
-								{
-									"name": "NAD83 / UTM zone 9N",
-									"code": "NAD83 / UTM zone 9N"
-								},
-								{
-									"name": "NAD83 / UTM zone 10N",
-									"code": "NAD83 / UTM zone 10N"
-								},
-								{
-									"name": "NAD83 / UTM zone 11N",
-									"code": "NAD83 / UTM zone 11N"
-								},
-								{
-									"name": "NAD83 / UTM zone 12N",
-									"code": "NAD83 / UTM zone 12N"
-								},
-								{
-									"name": "NAD83 / UTM zone 13N",
-									"code": "NAD83 / UTM zone 13N"
-								},
-								{
-									"name": "NAD83 / UTM zone 14N",
-									"code": "NAD83 / UTM zone 14N"
-								},
-								{
-									"name": "NAD83 / UTM zone 15N",
-									"code": "NAD83 / UTM zone 15N"
-								},
-								{
-									"name": "NAD83 / UTM zone 16N",
-									"code": "NAD83 / UTM zone 16N"
-								},
-								{
-									"name": "NAD83 / UTM zone 17N",
-									"code": "NAD83 / UTM zone 17N"
-								},
-								{
-									"name": "NAD83 / UTM zone 18N",
-									"code": "NAD83 / UTM zone 18N"
-								},
-								{
-									"name": "NAD83 / UTM zone 19N",
-									"code": "NAD83 / UTM zone 19N"
-								},
-								{
-									"name": "NAD83 / UTM zone 20N",
-									"code": "NAD83 / UTM zone 20N"
-								},
-								{
-									"name": "NAD83 / UTM zone 21N",
-									"code": "NAD83 / UTM zone 21N"
-								},
-								{
-									"name": "NAD83 / UTM zone 22N",
-									"code": "NAD83 / UTM zone 22N"
-								},
-								{
-									"name": "NRCan Lambert NAD 83",
-									"code": "NRCan Lambert NAD 83"
-								},
-								{
-									"name": "unknown",
-									"code": "unknown"
-								}
-							]
-						}
-					},
-					{
-						"name": "FORMAT",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Format",
-						"modelName": "FORMAT",
-						"domain": {
-							"domainName": "Format_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Dataset format",
-							"codedValues": [
-								{
-									"name": "File Geodatabase",
-									"code": "gdb"
-								},
-								{
-									"name": "Personal Geodatabase",
-									"code": "mdb"
-								},
-								{
-									"name": "shapefile",
-									"code": "shapefile"
-								},
-								{
-									"name": "mapinfo",
-									"code": "mapinfo"
-								},
-								{
-									"name": "GML",
-									"code": "GML"
-								},
-								{
-									"name": "e00",
-									"code": "e00"
-								},
-								{
-									"name": "unknown",
-									"code": "unknown"
-								}
-							]
-						}
-					},
-					{
-						"name": "DQ_SCOPE_LEVEL",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Quality Scope Level",
-						"modelName": "DQ_SCOPE_LEVEL",
-						"domain": {
-							"domainName": "QualityScope_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Dataset quality scope",
-							"codedValues": [
-								{
-									"name": "attribute",
-									"code": "attribute"
-								},
-								{
-									"name": "attribute type",
-									"code": "attributeType"
-								},
-								{
-									"name": "collection hardware",
-									"code": "collectionHardware"
-								},
-								{
-									"name": "collection session",
-									"code": "collectionSession"
-								},
-								{
-									"name": "dataset",
-									"code": "dataset"
-								},
-								{
-									"name": "series",
-									"code": "series"
-								},
-								{
-									"name": "non geographic dataset",
-									"code": "nonGeographicDataset"
-								},
-								{
-									"name": "dimension group",
-									"code": "dimensionGroup"
-								},
-								{
-									"name": "feature",
-									"code": "feature"
-								},
-								{
-									"name": "feature type",
-									"code": "featureType"
-								},
-								{
-									"name": "property type",
-									"code": "propertyType"
-								},
-								{
-									"name": "field session",
-									"code": "fieldSession"
-								},
-								{
-									"name": "software",
-									"code": "software"
-								},
-								{
-									"name": "service",
-									"code": "service"
-								},
-								{
-									"name": "model",
-									"code": "model"
-								},
-								{
-									"name": "tile",
-									"code": "tile"
-								}
-							]
-						}
-					},
-					{
-						"name": "DQ_STATEMENT_FR",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 2000,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Énoncé Qualité Données",
-						"modelName": "DQ_STATEMENT_FR"
-					},
-					{
-						"name": "DQ_STATEMENT",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 2000,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Data Quality Statement",
-						"modelName": "DQ_STATEMENT"
-					},
-					{
-						"name": "GSC_CITATION",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 2000,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "GSC Complete Citation",
-						"modelName": "GSC_CITATION"
-					},
-					{
-						"name": "GSC_PUB_TYPE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "GSC Publication Type",
-						"modelName": "GSC_PUB_TYPE",
-						"domain": {
-							"domainName": "PublicationType_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Publication type",
-							"codedValues": [
-								{
-									"name": "Bulletin",
-									"code": "Bulletin"
-								},
-								{
-									"name": "Current Research",
-									"code": "CurrentResearch"
-								},
-								{
-									"name": "Popular Geoscience",
-									"code": "PopularGeoscience"
-								},
-								{
-									"name": "A-Series Map",
-									"code": "A-SeriesMap"
-								},
-								{
-									"name": "Open File",
-									"code": "OpenFile"
-								},
-								{
-									"name": "Technical Note",
-									"code": "TechnicalNote"
-								},
-								{
-									"name": "Data",
-									"code": "Data"
-								},
-								{
-									"name": "Scientific Presentation",
-									"code": "ScientificPresentation"
-								},
-								{
-									"name": "Other",
-									"code": "Other"
-								},
-								{
-									"name": "Canadian Geoscience Map (preliminary)",
-									"code": "CGM (preliminary)"
-								},
-								{
-									"name": "Canadian Geoscience Map (final)",
-									"code": "CGM (final)"
-								}
-							]
-						}
-					},
-					{
-						"name": "GSC_PUB_NUMBER",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "GSC Publication Number",
-						"modelName": "GSC_PUB_NUMBER"
-					},
-					{
-						"name": "GSC_PUB_DATE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 10,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "GSC Publication Date",
-						"modelName": "GSC_PUB_DATE"
-					},
-					{
-						"name": "GSC_PUB_DATE_TYPE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "GSC Publication Date Type",
-						"modelName": "GSC_PUB_DATE_TYPE",
-						"domain": {
-							"domainName": "DateType_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Date type",
-							"codedValues": [
-								{
-									"name": "creation",
-									"code": "creation"
-								},
-								{
-									"name": "adopted",
-									"code": "adopted"
-								},
-								{
-									"name": "deprecated",
-									"code": "deprecated"
-								},
-								{
-									"name": "in force",
-									"code": "inForce"
-								},
-								{
-									"name": "not available",
-									"code": "notAvailable"
-								},
-								{
-									"name": "publication",
-									"code": "publication"
-								},
-								{
-									"name": "revision",
-									"code": "revision"
-								},
-								{
-									"name": "superseded",
-									"code": "superseded"
-								}
-							]
-						}
-					},
-					{
-						"name": "GSC_PUB_CONTACT",
-						"type": "esriFieldTypeSingle",
-						"isNullable": false,
-						"length": 4,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "GSC Publication Contact",
-						"modelName": "GSC_PUB_CONTACT"
-					},
-					{
-						"name": "GSC_PUB_CONTACT_ROLE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "GSC Publication Contact Role",
-						"modelName": "GSC_PUB_CONTACT_ROLE",
-						"domain": {
-							"domainName": "MD_ContactRole_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Contact role",
-							"codedValues": [
-								{
-									"name": "resource provider",
-									"code": "resourceProvider"
-								},
-								{
-									"name": "custodian",
-									"code": "custodian"
-								},
-								{
-									"name": "owner",
-									"code": "owner"
-								},
-								{
-									"name": "user",
-									"code": "user"
-								},
-								{
-									"name": "distributor",
-									"code": "distributor"
-								},
-								{
-									"name": "originator",
-									"code": "originator"
-								},
-								{
-									"name": "point of contact",
-									"code": "pointOfcontact"
-								},
-								{
-									"name": "principal investigator",
-									"code": "principalInvestigator"
-								},
-								{
-									"name": "processor",
-									"code": "processor"
-								},
-								{
-									"name": "publisher",
-									"code": "publisher"
-								},
-								{
-									"name": "author",
-									"code": "author"
-								},
-								{
-									"name": "collaborator",
-									"code": "collaborator"
-								},
-								{
-									"name": "editor",
-									"code": "editor"
-								},
-								{
-									"name": "mediator",
-									"code": "mediator"
-								},
-								{
-									"name": "rights Holder",
-									"code": "rightsHolder"
-								}
-							]
-						}
-					},
-					{
-						"name": "GSC_DISTRIB_CNT",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 8,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "GSC Distribution Contact",
-						"modelName": "GSC_DISTRIB_CNT"
-					},
-					{
-						"name": "GSC_DISTRIB_CNT_ROLE",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 50,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "GSC Distribution Contact Role",
-						"modelName": "GSC_DISTRIB_CNT_ROLE",
-						"domain": {
-							"domainName": "MD_ContactRole_DID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Contact role",
-							"codedValues": [
-								{
-									"name": "resource provider",
-									"code": "resourceProvider"
-								},
-								{
-									"name": "custodian",
-									"code": "custodian"
-								},
-								{
-									"name": "owner",
-									"code": "owner"
-								},
-								{
-									"name": "user",
-									"code": "user"
-								},
-								{
-									"name": "distributor",
-									"code": "distributor"
-								},
-								{
-									"name": "originator",
-									"code": "originator"
-								},
-								{
-									"name": "point of contact",
-									"code": "pointOfcontact"
-								},
-								{
-									"name": "principal investigator",
-									"code": "principalInvestigator"
-								},
-								{
-									"name": "processor",
-									"code": "processor"
-								},
-								{
-									"name": "publisher",
-									"code": "publisher"
-								},
-								{
-									"name": "author",
-									"code": "author"
-								},
-								{
-									"name": "collaborator",
-									"code": "collaborator"
-								},
-								{
-									"name": "editor",
-									"code": "editor"
-								},
-								{
-									"name": "mediator",
-									"code": "mediator"
-								},
-								{
-									"name": "rights Holder",
-									"code": "rightsHolder"
-								}
-							]
-						}
-					},
-					{
-						"name": "NAP_LOG_NAME",
-						"type": "esriFieldTypeString",
-						"isNullable": false,
-						"length": 20,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "NAP Web Form Login Name",
-						"modelName": "NAP_LOG_NAME"
-					},
-					{
 						"name": "DOI",
 						"type": "esriFieldTypeString",
-						"isNullable": false,
+						"isNullable": true,
 						"length": 255,
 						"precision": 0,
 						"scale": 0,
@@ -5008,14 +3510,28 @@
 						"modelName": "DOI"
 					},
 					{
-						"name": "NAP_METAID",
+						"name": "DATA_MODEL_VERSION",
 						"type": "esriFieldTypeString",
 						"isNullable": true,
-						"length": 15,
+						"length": 50,
 						"precision": 0,
-						"scale": 0,
-						"aliasName": "MetaID NAP",
-						"modelName": "NAP_METAID"
+						"scale": 0
+					},
+					{
+						"name": "BEDROCK_TOOLS_VERSION",
+						"type": "esriFieldTypeString",
+						"isNullable": true,
+						"length": 50,
+						"precision": 0,
+						"scale": 0
+					},
+					{
+						"name": "SOFTWARE_VERSION",
+						"type": "esriFieldTypeString",
+						"isNullable": true,
+						"length": 50,
+						"precision": 0,
+						"scale": 0
 					}
 				]
 			},
@@ -5114,7 +3630,7 @@
 						"name": "PROJECTNAME",
 						"type": "esriFieldTypeString",
 						"isNullable": false,
-						"length": 255,
+						"length": 500,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Project Name",
@@ -5124,7 +3640,7 @@
 						"name": "PROJECTNOM",
 						"type": "esriFieldTypeString",
 						"isNullable": false,
-						"length": 255,
+						"length": 500,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Nom Projet",
@@ -5174,7 +3690,7 @@
 						"name": "REMARKS",
 						"type": "esriFieldTypeString",
 						"isNullable": true,
-						"length": 255,
+						"length": 500,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Remarks",
@@ -5306,7 +3822,7 @@
 						"name": "S_ACTIVITYNAME",
 						"type": "esriFieldTypeString",
 						"isNullable": false,
-						"length": 255,
+						"length": 500,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Sub_Activity Name",
@@ -5346,7 +3862,7 @@
 						"name": "DESCRIPTION",
 						"type": "esriFieldTypeString",
 						"isNullable": true,
-						"length": 255,
+						"length": 500,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Description",
@@ -5497,7 +4013,7 @@
 						"name": "GEOEVENT_NAME",
 						"type": "esriFieldTypeString",
 						"isNullable": true,
-						"length": 254,
+						"length": 500,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Event Name",
@@ -6923,7 +5439,7 @@
 						"name": "ROLEDESC",
 						"type": "esriFieldTypeString",
 						"isNullable": true,
-						"length": 255,
+						"length": 500,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Role Description",
@@ -6963,7 +5479,7 @@
 						"name": "REMARKS",
 						"type": "esriFieldTypeString",
 						"isNullable": true,
-						"length": 255,
+						"length": 500,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Remarks",
@@ -7370,7 +5886,7 @@
 						"name": "SOURCENAME",
 						"type": "esriFieldTypeString",
 						"isNullable": true,
-						"length": 255,
+						"length": 500,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Source Name",
@@ -8165,7 +6681,7 @@
 								"name": "REMARKS",
 								"type": "esriFieldTypeString",
 								"isNullable": true,
-								"length": 255,
+								"length": 500,
 								"precision": 0,
 								"scale": 0,
 								"aliasName": "Point Remarks",
@@ -8175,7 +6691,7 @@
 								"name": "EDITREMARKS",
 								"type": "esriFieldTypeString",
 								"isNullable": true,
-								"length": 255,
+								"length": 500,
 								"precision": 0,
 								"scale": 0,
 								"aliasName": "Editing Remarks",
@@ -8722,7 +7238,7 @@
 								"name": "NAME",
 								"type": "esriFieldTypeString",
 								"isNullable": true,
-								"length": 255,
+								"length": 500,
 								"precision": 0,
 								"scale": 0,
 								"aliasName": "Geological Name",
@@ -8874,7 +7390,7 @@
 								"name": "REMARKS",
 								"type": "esriFieldTypeString",
 								"isNullable": true,
-								"length": 255,
+								"length": 500,
 								"precision": 0,
 								"scale": 0,
 								"aliasName": "Line Remarks",
@@ -8884,7 +7400,7 @@
 								"name": "EDITREMARKS",
 								"type": "esriFieldTypeString",
 								"isNullable": true,
-								"length": 255,
+								"length": 500,
 								"precision": 0,
 								"scale": 0,
 								"aliasName": "Editing Remarks",
@@ -9968,7 +8484,7 @@
 								"name": "REMARKS",
 								"type": "esriFieldTypeString",
 								"isNullable": true,
-								"length": 255,
+								"length": 500,
 								"precision": 0,
 								"scale": 0,
 								"aliasName": "Remarks",
@@ -10344,7 +8860,7 @@
 								"name": "REMARKS",
 								"type": "esriFieldTypeString",
 								"isNullable": true,
-								"length": 255,
+								"length": 500,
 								"precision": 0,
 								"scale": 0,
 								"aliasName": "Remarks",
@@ -10947,7 +9463,7 @@
 						"name": "REMARKS",
 						"type": "esriFieldTypeString",
 						"isNullable": true,
-						"length": 255,
+						"length": 500,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Remarks",
