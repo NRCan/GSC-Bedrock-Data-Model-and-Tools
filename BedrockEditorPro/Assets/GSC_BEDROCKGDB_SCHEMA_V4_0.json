@@ -1,5 +1,5 @@
 {
-	"dateExported": "2026-12-16T16:17:24",
+	"dateExported": "2026-12-16T16:21:24",
 	"datasetType": "DEWorkspace",
 	"catalogPath": "C:\\Users\\ghuotvez\\OneDrive - NRCan RNCan\\Geological Data Flow\\GSC_Data_Models\\BedrockDataModel\\New File Geodatabase.gdb",
 	"name": "New File Geodatabase.gdb",
@@ -3515,7 +3515,9 @@
 						"isNullable": true,
 						"length": 50,
 						"precision": 0,
-						"scale": 0
+						"scale": 0,
+						"aliasName": "DATA_MODEL_VERSION",
+						"defaultValue": "4.0"
 					},
 					{
 						"name": "BEDROCK_TOOLS_VERSION",
@@ -3523,13 +3525,31 @@
 						"isNullable": true,
 						"length": 50,
 						"precision": 0,
-						"scale": 0
+						"scale": 0,
+						"aliasName": "BEDROCK_TOOLS_VERSION",
+						"defaultValue": "4.0.0"
 					},
 					{
 						"name": "SOFTWARE_VERSION",
 						"type": "esriFieldTypeString",
 						"isNullable": true,
 						"length": 50,
+						"precision": 0,
+						"scale": 0
+					},
+					{
+						"name": "Field",
+						"type": "esriFieldTypeInteger",
+						"isNullable": true,
+						"length": 4,
+						"precision": 0,
+						"scale": 0
+					},
+					{
+						"name": "Field1",
+						"type": "esriFieldTypeInteger",
+						"isNullable": true,
+						"length": 4,
 						"precision": 0,
 						"scale": 0
 					}
