@@ -697,10 +697,10 @@
   <data name="FormLegendItemsDeleteAlreadyExists" xml:space="preserve">
     <value>Selected item to delete still has digitized geometries, cannot proceed with deletion.</value>
   </data>
-  <data name="GSC_BEDROCKGDB_SCHEMA_V4_0" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\GSC_BEDROCKGDB_SCHEMA_V4_0.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
   <data name="ButtonEnvironmentAddProjectLayersTitle" xml:space="preserve">
     <value>Project layers</value>
+  </data>
+  <data name="GSC_BEDROCKGDB_SCHEMA_V4_0" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\GSC_BEDROCKGDB_SCHEMA_V4_0.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
 </root>
