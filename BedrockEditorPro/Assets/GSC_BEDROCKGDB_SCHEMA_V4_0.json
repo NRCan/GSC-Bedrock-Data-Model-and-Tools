@@ -1,8 +1,8 @@
 {
-	"dateExported": "2026-12-16T16:21:24",
+	"dateExported": "2026-12-17T13:27:35",
 	"datasetType": "DEWorkspace",
-	"catalogPath": "C:\\Users\\ghuotvez\\OneDrive - NRCan RNCan\\Geological Data Flow\\GSC_Data_Models\\BedrockDataModel\\New File Geodatabase.gdb",
-	"name": "New File Geodatabase.gdb",
+	"catalogPath": "C:\\Users\\ghuotvez\\OneDrive - NRCan RNCan\\Geological Data Flow\\GSC_Data_Models\\BedrockDataModel\\Schema_4_0_261217.gdb",
+	"name": "Schema_4_0_261217.gdb",
 	"childrenExpanded": false,
 	"workspaceType": "esriLocalDatabaseWorkspace",
 	"workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
@@ -15,54 +15,9 @@
 	"domains": [
 		{
 			"type": "codedValue",
-			"name": "PublicationType_DID",
-			"description": "Publication type",
-			"codedValues": [
-				{
-					"name": "Bulletin",
-					"code": "Bulletin"
-				},
-				{
-					"name": "Current Research",
-					"code": "CurrentResearch"
-				},
-				{
-					"name": "Popular Geoscience",
-					"code": "PopularGeoscience"
-				},
-				{
-					"name": "A-Series Map",
-					"code": "A-SeriesMap"
-				},
-				{
-					"name": "Open File",
-					"code": "OpenFile"
-				},
-				{
-					"name": "Technical Note",
-					"code": "TechnicalNote"
-				},
-				{
-					"name": "Data",
-					"code": "Data"
-				},
-				{
-					"name": "Scientific Presentation",
-					"code": "ScientificPresentation"
-				},
-				{
-					"name": "Other",
-					"code": "Other"
-				},
-				{
-					"name": "Canadian Geoscience Map (preliminary)",
-					"code": "CGM (preliminary)"
-				},
-				{
-					"name": "Canadian Geoscience Map (final)",
-					"code": "CGM (final)"
-				}
-			],
+			"name": "Participant_PID",
+			"description": "Project specific values for Participant",
+			"codedValues": [],
 			"fieldType": "esriFieldTypeString",
 			"mergePolicy": "esriMPTDefaultValue",
 			"splitPolicy": "esriSPTDuplicate"
@@ -255,9 +210,92 @@
 		},
 		{
 			"type": "codedValue",
-			"name": "Participant_PID",
-			"description": "Project specific values for Participant",
-			"codedValues": [],
+			"name": "PublicationType_DID",
+			"description": "Publication type",
+			"codedValues": [
+				{
+					"name": "Bulletin",
+					"code": "Bulletin"
+				},
+				{
+					"name": "Current Research",
+					"code": "CurrentResearch"
+				},
+				{
+					"name": "Popular Geoscience",
+					"code": "PopularGeoscience"
+				},
+				{
+					"name": "A-Series Map",
+					"code": "A-SeriesMap"
+				},
+				{
+					"name": "Open File",
+					"code": "OpenFile"
+				},
+				{
+					"name": "Technical Note",
+					"code": "TechnicalNote"
+				},
+				{
+					"name": "Data",
+					"code": "Data"
+				},
+				{
+					"name": "Scientific Presentation",
+					"code": "ScientificPresentation"
+				},
+				{
+					"name": "Other",
+					"code": "Other"
+				},
+				{
+					"name": "Canadian Geoscience Map (preliminary)",
+					"code": "CGM (preliminary)"
+				},
+				{
+					"name": "Canadian Geoscience Map (final)",
+					"code": "CGM (final)"
+				}
+			],
+			"fieldType": "esriFieldTypeString",
+			"mergePolicy": "esriMPTDefaultValue",
+			"splitPolicy": "esriSPTDuplicate"
+		},
+		{
+			"type": "codedValue",
+			"name": "Struc_Method_SID",
+			"description": "Method of acquisition",
+			"codedValues": [
+				{
+					"name": "measured at station",
+					"code": "01"
+				},
+				{
+					"name": "estimated at station",
+					"code": "02"
+				},
+				{
+					"name": "estimated remotely",
+					"code": "03"
+				},
+				{
+					"name": "calculated from data",
+					"code": "04"
+				},
+				{
+					"name": "calculated from imagery",
+					"code": "05"
+				},
+				{
+					"name": "acquired from historical data",
+					"code": "06"
+				},
+				{
+					"name": "not entered",
+					"code": "66"
+				}
+			],
 			"fieldType": "esriFieldTypeString",
 			"mergePolicy": "esriMPTDefaultValue",
 			"splitPolicy": "esriSPTDuplicate"
@@ -334,36 +372,16 @@
 		},
 		{
 			"type": "codedValue",
-			"name": "Struc_Method_SID",
-			"description": "Method of acquisition",
+			"name": "Language_DID",
+			"description": "Language",
 			"codedValues": [
 				{
-					"name": "measured at station",
-					"code": "01"
+					"name": "english canadian",
+					"code": "en; CAN"
 				},
 				{
-					"name": "estimated at station",
-					"code": "02"
-				},
-				{
-					"name": "estimated remotely",
-					"code": "03"
-				},
-				{
-					"name": "calculated from data",
-					"code": "04"
-				},
-				{
-					"name": "calculated from imagery",
-					"code": "05"
-				},
-				{
-					"name": "acquired from historical data",
-					"code": "06"
-				},
-				{
-					"name": "not entered",
-					"code": "66"
+					"name": "francais canadien",
+					"code": "fra; CAN"
 				}
 			],
 			"fieldType": "esriFieldTypeString",
@@ -410,24 +428,6 @@
 				{
 					"name": "not entered",
 					"code": "66"
-				}
-			],
-			"fieldType": "esriFieldTypeString",
-			"mergePolicy": "esriMPTDefaultValue",
-			"splitPolicy": "esriSPTDuplicate"
-		},
-		{
-			"type": "codedValue",
-			"name": "Language_DID",
-			"description": "Language",
-			"codedValues": [
-				{
-					"name": "english canadian",
-					"code": "en; CAN"
-				},
-				{
-					"name": "francais canadien",
-					"code": "fra; CAN"
 				}
 			],
 			"fieldType": "esriFieldTypeString",
@@ -3310,9 +3310,9 @@
 					},
 					{
 						"name": "M_ACTIVITYID",
-						"type": "esriFieldTypeString",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": false,
-						"length": 25,
+						"length": 0,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Main_ActivityID",
@@ -3377,6 +3377,15 @@
 						"scale": 0,
 						"aliasName": "ProjectID",
 						"modelName": "PROJECTID"
+					},
+					{
+						"name": "STUDY_AREA_ID",
+						"type": "esriFieldTypeSmallInteger",
+						"isNullable": true,
+						"length": 2,
+						"precision": 0,
+						"scale": 0,
+						"aliasName": "STUDY_AREA_ID"
 					}
 				]
 			},
@@ -3405,7 +3414,26 @@
 						}
 					},
 					{
-						"name": "G60PROJECTID",
+						"name": "GDB_60_M_ACTIVITYID",
+						"isUnique": false,
+						"isAscending": true,
+						"fields": {
+							"fieldArray": [
+								{
+									"name": "M_ACTIVITYID",
+									"type": "esriFieldTypeSmallInteger",
+									"isNullable": false,
+									"length": 0,
+									"precision": 0,
+									"scale": 0,
+									"aliasName": "Main_ActivityID",
+									"modelName": "M_ACTIVITYID"
+								}
+							]
+						}
+					},
+					{
+						"name": "GDB_60_PROJECTID",
 						"isUnique": false,
 						"isAscending": true,
 						"fields": {
@@ -3424,20 +3452,19 @@
 						}
 					},
 					{
-						"name": "G60M_ACTIVITYID",
+						"name": "GDB_60_STUDY_AREA_ID",
 						"isUnique": false,
 						"isAscending": true,
 						"fields": {
 							"fieldArray": [
 								{
-									"name": "M_ACTIVITYID",
-									"type": "esriFieldTypeString",
-									"isNullable": false,
-									"length": 25,
+									"name": "STUDY_AREA_ID",
+									"type": "esriFieldTypeSmallInteger",
+									"isNullable": true,
+									"length": 2,
 									"precision": 0,
 									"scale": 0,
-									"aliasName": "Main_ActivityID",
-									"modelName": "M_ACTIVITYID"
+									"aliasName": "STUDY_AREA_ID"
 								}
 							]
 						}
@@ -3465,7 +3492,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{FA89CFB0-8F0C-472F-BD2F-4776D0DD7CA3}",
+			"catalogID": "{D36F9EBE-2865-49C7-8446-0673CEBBDEF9}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": []
 		},
@@ -3535,7 +3562,8 @@
 						"isNullable": true,
 						"length": 50,
 						"precision": 0,
-						"scale": 0
+						"scale": 0,
+						"aliasName": "SOFTWARE_VERSION"
 					},
 					{
 						"name": "Field",
@@ -3543,7 +3571,8 @@
 						"isNullable": true,
 						"length": 4,
 						"precision": 0,
-						"scale": 0
+						"scale": 0,
+						"aliasName": "Field"
 					},
 					{
 						"name": "Field1",
@@ -3551,7 +3580,8 @@
 						"isNullable": true,
 						"length": 4,
 						"precision": 0,
-						"scale": 0
+						"scale": 0,
+						"aliasName": "Field1"
 					}
 				]
 			},
@@ -3602,7 +3632,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{D118825B-EBF7-456F-8020-9381011C8799}",
+			"catalogID": "{679E2AE4-7B97-415F-905B-FF4903EE3607}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": []
 		},
@@ -3725,6 +3755,14 @@
 						"scale": 0,
 						"aliasName": "Web Link",
 						"modelName": "WEBLINK"
+					},
+					{
+						"name": "STUDY_AREA_ID",
+						"type": "esriFieldTypeSmallInteger",
+						"isNullable": true,
+						"length": 2,
+						"precision": 0,
+						"scale": 0
 					}
 				]
 			},
@@ -3770,6 +3808,24 @@
 								}
 							]
 						}
+					},
+					{
+						"name": "GDB_62_STUDY_AREA_ID",
+						"isUnique": false,
+						"isAscending": true,
+						"fields": {
+							"fieldArray": [
+								{
+									"name": "STUDY_AREA_ID",
+									"type": "esriFieldTypeSmallInteger",
+									"isNullable": true,
+									"length": 2,
+									"precision": 0,
+									"scale": 0,
+									"aliasName": "STUDY_AREA_ID"
+								}
+							]
+						}
 					}
 				]
 			},
@@ -3794,7 +3850,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{4D7F45DE-FF68-4695-9AF7-1A41392772E5}",
+			"catalogID": "{9A10BA8E-E520-4DDD-8284-DFE5F1060C36}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": []
 		},
@@ -3830,9 +3886,9 @@
 					},
 					{
 						"name": "S_ACTIVITYID",
-						"type": "esriFieldTypeString",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": false,
-						"length": 25,
+						"length": 0,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Sub_ActivityID",
@@ -3890,13 +3946,22 @@
 					},
 					{
 						"name": "M_ACTIVITYID",
-						"type": "esriFieldTypeString",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": true,
-						"length": 25,
+						"length": 0,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Main_ActivityID",
 						"modelName": "PROJECTID"
+					},
+					{
+						"name": "STUDY_AREA_ID",
+						"type": "esriFieldTypeSmallInteger",
+						"isNullable": true,
+						"length": 2,
+						"precision": 0,
+						"scale": 0,
+						"aliasName": "STUDY_AREA_ID"
 					}
 				]
 			},
@@ -3925,39 +3990,38 @@
 						}
 					},
 					{
-						"name": "G63S_ACTIVITYID",
-						"isUnique": false,
-						"isAscending": true,
-						"fields": {
-							"fieldArray": [
-								{
-									"name": "S_ACTIVITYID",
-									"type": "esriFieldTypeString",
-									"isNullable": false,
-									"length": 25,
-									"precision": 0,
-									"scale": 0,
-									"aliasName": "Sub_ActivityID",
-									"modelName": "M_ACTIVITYID"
-								}
-							]
-						}
-					},
-					{
-						"name": "G63M_ACTIVITYID",
+						"name": "GDB_63_M_ACTIVITYID",
 						"isUnique": false,
 						"isAscending": true,
 						"fields": {
 							"fieldArray": [
 								{
 									"name": "M_ACTIVITYID",
-									"type": "esriFieldTypeString",
+									"type": "esriFieldTypeSmallInteger",
 									"isNullable": true,
-									"length": 25,
+									"length": 0,
 									"precision": 0,
 									"scale": 0,
 									"aliasName": "Main_ActivityID",
 									"modelName": "PROJECTID"
+								}
+							]
+						}
+					},
+					{
+						"name": "GDB_63_STUDY_AREA_ID",
+						"isUnique": false,
+						"isAscending": true,
+						"fields": {
+							"fieldArray": [
+								{
+									"name": "STUDY_AREA_ID",
+									"type": "esriFieldTypeSmallInteger",
+									"isNullable": true,
+									"length": 2,
+									"precision": 0,
+									"scale": 0,
+									"aliasName": "STUDY_AREA_ID"
 								}
 							]
 						}
@@ -3985,7 +4049,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{7410E3B0-AA80-4F17-8076-FC9BBB590F57}",
+			"catalogID": "{02097E9B-AC1A-41D1-BBD9-C0DE6A963773}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": []
 		},
@@ -4021,9 +4085,9 @@
 					},
 					{
 						"name": "GEOEVENT_ID",
-						"type": "esriFieldTypeInteger",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": false,
-						"length": 4,
+						"length": 0,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Event ID",
@@ -4533,9 +4597,9 @@
 					},
 					{
 						"name": "SOURCEID",
-						"type": "esriFieldTypeString",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": true,
-						"length": 15,
+						"length": 0,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Source ID",
@@ -4568,16 +4632,16 @@
 						}
 					},
 					{
-						"name": "G64GEOEVENT_ID",
+						"name": "GDB_64_GEOEVENT_ID",
 						"isUnique": false,
 						"isAscending": true,
 						"fields": {
 							"fieldArray": [
 								{
 									"name": "GEOEVENT_ID",
-									"type": "esriFieldTypeInteger",
+									"type": "esriFieldTypeSmallInteger",
 									"isNullable": false,
-									"length": 4,
+									"length": 0,
 									"precision": 0,
 									"scale": 0,
 									"aliasName": "Event ID",
@@ -4587,16 +4651,16 @@
 						}
 					},
 					{
-						"name": "G64SOURCEID",
+						"name": "GDB_64_SOURCEID",
 						"isUnique": false,
 						"isAscending": true,
 						"fields": {
 							"fieldArray": [
 								{
 									"name": "SOURCEID",
-									"type": "esriFieldTypeString",
+									"type": "esriFieldTypeSmallInteger",
 									"isNullable": true,
-									"length": 15,
+									"length": 0,
 									"precision": 0,
 									"scale": 0,
 									"aliasName": "Source ID",
@@ -4628,7 +4692,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{4207A4F0-CDD2-4D9E-9BE9-09C6AAC24B1C}",
+			"catalogID": "{06FE121A-B98E-49F4-996F-15C964B290F5}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": []
 		},
@@ -5121,7 +5185,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{7FD12CD5-EA01-4E36-903B-DD81C935B35C}",
+			"catalogID": "{30F27B6B-15B7-4285-9E8E-0B646D675973}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": []
 		},
@@ -5157,9 +5221,9 @@
 					},
 					{
 						"name": "ORGID",
-						"type": "esriFieldTypeString",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": false,
-						"length": 25,
+						"length": 2,
 						"precision": 0,
 						"scale": 0,
 						"required": true,
@@ -5179,7 +5243,7 @@
 					{
 						"name": "ORGNAME",
 						"type": "esriFieldTypeString",
-						"isNullable": false,
+						"isNullable": true,
 						"length": 255,
 						"precision": 0,
 						"scale": 0,
@@ -5190,7 +5254,7 @@
 					{
 						"name": "ORGADD",
 						"type": "esriFieldTypeString",
-						"isNullable": false,
+						"isNullable": true,
 						"length": 255,
 						"precision": 0,
 						"scale": 0,
@@ -5201,7 +5265,7 @@
 					{
 						"name": "ORGPHONE",
 						"type": "esriFieldTypeString",
-						"isNullable": false,
+						"isNullable": true,
 						"length": 25,
 						"precision": 0,
 						"scale": 0,
@@ -5256,16 +5320,16 @@
 						}
 					},
 					{
-						"name": "G66ORGID",
+						"name": "GDB_66_ORGID",
 						"isUnique": false,
 						"isAscending": true,
 						"fields": {
 							"fieldArray": [
 								{
 									"name": "ORGID",
-									"type": "esriFieldTypeString",
+									"type": "esriFieldTypeSmallInteger",
 									"isNullable": false,
-									"length": 25,
+									"length": 2,
 									"precision": 0,
 									"scale": 0,
 									"required": true,
@@ -5298,7 +5362,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{AFAC419E-DAFA-4E7A-B479-EE48DE54672F}",
+			"catalogID": "{28B05A8C-7B21-4F9C-BD2C-9C944BD53CCA}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": []
 		},
@@ -5334,9 +5398,9 @@
 					},
 					{
 						"name": "PARTICIPANTID",
-						"type": "esriFieldTypeString",
-						"isNullable": true,
-						"length": 15,
+						"type": "esriFieldTypeSmallInteger",
+						"isNullable": false,
+						"length": 2,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "ParticipantID",
@@ -5344,9 +5408,9 @@
 					},
 					{
 						"name": "PERSONID",
-						"type": "esriFieldTypeInteger",
-						"isNullable": true,
-						"length": 4,
+						"type": "esriFieldTypeSmallInteger",
+						"isNullable": false,
+						"length": 2,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "PersonID",
@@ -5354,9 +5418,9 @@
 					},
 					{
 						"name": "M_ACTIVITYID",
-						"type": "esriFieldTypeString",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": true,
-						"length": 25,
+						"length": 2,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "M_ActivityID",
@@ -5364,9 +5428,9 @@
 					},
 					{
 						"name": "S_ACTIVITYID",
-						"type": "esriFieldTypeString",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": true,
-						"length": 25,
+						"length": 2,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "S_ActivityID",
@@ -5466,16 +5530,6 @@
 						"modelName": "ROLEDESC"
 					},
 					{
-						"name": "GEOLCODE",
-						"type": "esriFieldTypeString",
-						"isNullable": true,
-						"length": 10,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Geologist Code",
-						"modelName": "GEOLCODE"
-					},
-					{
 						"name": "STARTDATE",
 						"type": "esriFieldTypeString",
 						"isNullable": true,
@@ -5504,16 +5558,6 @@
 						"scale": 0,
 						"aliasName": "Remarks",
 						"modelName": "REMARKS"
-					},
-					{
-						"name": "METAID",
-						"type": "esriFieldTypeString",
-						"isNullable": true,
-						"length": 30,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "MetaID",
-						"modelName": "METAID"
 					}
 				]
 			},
@@ -5542,77 +5586,39 @@
 						}
 					},
 					{
-						"name": "G67S_ACTIVITYID",
-						"isUnique": false,
-						"isAscending": true,
-						"fields": {
-							"fieldArray": [
-								{
-									"name": "S_ACTIVITYID",
-									"type": "esriFieldTypeString",
-									"isNullable": true,
-									"length": 25,
-									"precision": 0,
-									"scale": 0,
-									"aliasName": "S_ActivityID",
-									"modelName": "S_ACTIVITYID"
-								}
-							]
-						}
-					},
-					{
-						"name": "G67METAID",
-						"isUnique": false,
-						"isAscending": true,
-						"fields": {
-							"fieldArray": [
-								{
-									"name": "METAID",
-									"type": "esriFieldTypeString",
-									"isNullable": true,
-									"length": 30,
-									"precision": 0,
-									"scale": 0,
-									"aliasName": "MetaID",
-									"modelName": "METAID"
-								}
-							]
-						}
-					},
-					{
-						"name": "G67PARTICIPANTID",
-						"isUnique": false,
-						"isAscending": true,
-						"fields": {
-							"fieldArray": [
-								{
-									"name": "PARTICIPANTID",
-									"type": "esriFieldTypeString",
-									"isNullable": true,
-									"length": 15,
-									"precision": 0,
-									"scale": 0,
-									"aliasName": "ParticipantID",
-									"modelName": "PARTICIPANTID"
-								}
-							]
-						}
-					},
-					{
-						"name": "G67M_ACTIVITYID",
+						"name": "GDB_67_M_ACTIVITYID",
 						"isUnique": false,
 						"isAscending": true,
 						"fields": {
 							"fieldArray": [
 								{
 									"name": "M_ACTIVITYID",
-									"type": "esriFieldTypeString",
+									"type": "esriFieldTypeSmallInteger",
 									"isNullable": true,
-									"length": 25,
+									"length": 2,
 									"precision": 0,
 									"scale": 0,
 									"aliasName": "M_ActivityID",
 									"modelName": "M_ACTIVITYID"
+								}
+							]
+						}
+					},
+					{
+						"name": "GDB_67_PERSONID",
+						"isUnique": false,
+						"isAscending": true,
+						"fields": {
+							"fieldArray": [
+								{
+									"name": "PERSONID",
+									"type": "esriFieldTypeSmallInteger",
+									"isNullable": false,
+									"length": 2,
+									"precision": 0,
+									"scale": 0,
+									"aliasName": "PersonID",
+									"modelName": "PERSONID"
 								}
 							]
 						}
@@ -5640,7 +5646,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{DBADBBD0-4245-4B86-B135-54F97A7C0B6C}",
+			"catalogID": "{339F6472-D962-4349-8B4C-5635D9D8DEA4}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": []
 		},
@@ -5676,9 +5682,9 @@
 					},
 					{
 						"name": "PERSONID",
-						"type": "esriFieldTypeInteger",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": false,
-						"length": 4,
+						"length": 2,
 						"precision": 0,
 						"scale": 0,
 						"required": true,
@@ -5760,9 +5766,9 @@
 					},
 					{
 						"name": "ORGID",
-						"type": "esriFieldTypeString",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": true,
-						"length": 25,
+						"length": 2,
 						"precision": 0,
 						"scale": 0,
 						"required": true,
@@ -5796,26 +5802,6 @@
 						}
 					},
 					{
-						"name": "G68ORGID",
-						"isUnique": false,
-						"isAscending": true,
-						"fields": {
-							"fieldArray": [
-								{
-									"name": "ORGID",
-									"type": "esriFieldTypeString",
-									"isNullable": true,
-									"length": 25,
-									"precision": 0,
-									"scale": 0,
-									"required": true,
-									"aliasName": "OrganizationID",
-									"modelName": "ORGID"
-								}
-							]
-						}
-					},
-					{
 						"name": "G68PERSONID",
 						"isUnique": false,
 						"isAscending": true,
@@ -5823,14 +5809,34 @@
 							"fieldArray": [
 								{
 									"name": "PERSONID",
-									"type": "esriFieldTypeInteger",
+									"type": "esriFieldTypeSmallInteger",
 									"isNullable": false,
-									"length": 4,
+									"length": 2,
 									"precision": 0,
 									"scale": 0,
 									"required": true,
 									"aliasName": "PersonID",
 									"modelName": "PERSONID"
+								}
+							]
+						}
+					},
+					{
+						"name": "GDB_68_ORGID",
+						"isUnique": false,
+						"isAscending": true,
+						"fields": {
+							"fieldArray": [
+								{
+									"name": "ORGID",
+									"type": "esriFieldTypeSmallInteger",
+									"isNullable": true,
+									"length": 2,
+									"precision": 0,
+									"scale": 0,
+									"required": true,
+									"aliasName": "OrganizationID",
+									"modelName": "ORGID"
 								}
 							]
 						}
@@ -5858,7 +5864,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{490415B8-7F8D-45C5-848E-48C1C1A4525F}",
+			"catalogID": "{3A9F5671-DCED-4391-9B92-2F063B1CDBE7}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": []
 		},
@@ -5894,9 +5900,9 @@
 					},
 					{
 						"name": "SOURCEID",
-						"type": "esriFieldTypeString",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": false,
-						"length": 15,
+						"length": 2,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "SourceID",
@@ -5961,6 +5967,14 @@
 						"scale": 0,
 						"aliasName": "Remarks",
 						"modelName": "REMARKS"
+					},
+					{
+						"name": "STUDY_AREA_ID",
+						"type": "esriFieldTypeSmallInteger",
+						"isNullable": true,
+						"length": 2,
+						"precision": 0,
+						"scale": 0
 					}
 				]
 			},
@@ -5989,20 +6003,38 @@
 						}
 					},
 					{
-						"name": "G69SOURCEID",
+						"name": "GDB_69_SOURCEID",
 						"isUnique": false,
 						"isAscending": true,
 						"fields": {
 							"fieldArray": [
 								{
 									"name": "SOURCEID",
-									"type": "esriFieldTypeString",
+									"type": "esriFieldTypeSmallInteger",
 									"isNullable": false,
-									"length": 15,
+									"length": 2,
 									"precision": 0,
 									"scale": 0,
 									"aliasName": "SourceID",
 									"modelName": "SRCREFID"
+								}
+							]
+						}
+					},
+					{
+						"name": "GDB_69_STUDY_AREA_ID",
+						"isUnique": false,
+						"isAscending": true,
+						"fields": {
+							"fieldArray": [
+								{
+									"name": "STUDY_AREA_ID",
+									"type": "esriFieldTypeSmallInteger",
+									"isNullable": true,
+									"length": 2,
+									"precision": 0,
+									"scale": 0,
+									"aliasName": "STUDY_AREA_ID"
 								}
 							]
 						}
@@ -6030,139 +6062,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{D46E651F-7D2F-4D39-B54C-98FF740FB48D}",
-			"fieldFilteringEnabled": false,
-			"attributeRules": []
-		},
-		{
-			"catalogPath": "\\P_STUDY_AREA_INDEX",
-			"name": "P_STUDY_AREA_INDEX",
-			"childrenExpanded": false,
-			"datasetType": "esriDTTable",
-			"dsId": 70,
-			"versioned": false,
-			"canVersion": false,
-			"configurationKeyword": "",
-			"requiredGeodatabaseClientVersion": "10.0",
-			"changeTracked": false,
-			"replicaTracked": false,
-			"hasOID": true,
-			"hasOID64": false,
-			"oidFieldName": "OBJECTID",
-			"fields": {
-				"fieldArray": [
-					{
-						"name": "OBJECTID",
-						"type": "esriFieldTypeOID",
-						"isNullable": false,
-						"length": 4,
-						"precision": 0,
-						"scale": 0,
-						"required": true,
-						"editable": false,
-						"domainFixed": true,
-						"aliasName": "OBJECTID",
-						"modelName": "OBJECTID"
-					},
-					{
-						"name": "TABLENAME",
-						"type": "esriFieldTypeString",
-						"isNullable": true,
-						"length": 25,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Table Name",
-						"modelName": "TABLENAME"
-					},
-					{
-						"name": "TABLE_RELATEDID",
-						"type": "esriFieldTypeString",
-						"isNullable": true,
-						"length": 25,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "Table RelatedID",
-						"modelName": "TABLE_RELATEDID"
-					},
-					{
-						"name": "FC_NAME",
-						"type": "esriFieldTypeString",
-						"isNullable": true,
-						"length": 15,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "FeatureClass Name",
-						"modelName": "FC_NAME"
-					}
-				]
-			},
-			"indexes": {
-				"indexArray": [
-					{
-						"name": "FDO_OBJECTID",
-						"isUnique": true,
-						"isAscending": true,
-						"fields": {
-							"fieldArray": [
-								{
-									"name": "OBJECTID",
-									"type": "esriFieldTypeOID",
-									"isNullable": false,
-									"length": 4,
-									"precision": 0,
-									"scale": 0,
-									"required": true,
-									"editable": false,
-									"domainFixed": true,
-									"aliasName": "OBJECTID",
-									"modelName": "OBJECTID"
-								}
-							]
-						}
-					},
-					{
-						"name": "G70TABLE_RELATED",
-						"isUnique": false,
-						"isAscending": true,
-						"fields": {
-							"fieldArray": [
-								{
-									"name": "TABLE_RELATEDID",
-									"type": "esriFieldTypeString",
-									"isNullable": true,
-									"length": 25,
-									"precision": 0,
-									"scale": 0,
-									"aliasName": "Table RelatedID",
-									"modelName": "TABLE_RELATEDID"
-								}
-							]
-						}
-					}
-				]
-			},
-			"clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
-			"extClsId": "",
-			"relationshipClassNames": {
-				"names": []
-			},
-			"aliasName": "Project Study Area Index",
-			"modelName": "",
-			"hasGlobalID": false,
-			"globalIdFieldName": "",
-			"rasterFieldName": "",
-			"extensionProperties": {
-				"type": "PropertySet",
-				"propertySetItems": []
-			},
-			"controllerMemberships": [],
-			"editorTrackingEnabled": false,
-			"creatorFieldName": "",
-			"createdAtFieldName": "",
-			"lastEditorFieldName": "",
-			"editedAtFieldName": "",
-			"isTimeInUTC": true,
-			"catalogID": "{380658C6-266A-4766-A923-E5BD15AA0E58}",
+			"catalogID": "{640B4CCD-AA96-46B8-89C8-D3DA2A06F114}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": []
 		},
@@ -6292,7 +6192,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{73BD074C-79FB-4708-99FB-7BE8658486FC}",
+			"catalogID": "{E6906413-2CD6-4CEF-AD05-F5F2EB6A6422}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": []
 		},
@@ -6422,7 +6322,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{115DD08D-7DA1-41B6-80D4-3156E9B10B09}",
+			"catalogID": "{FF712AD0-FDAE-4B82-B036-61DFA87CBC53}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": []
 		},
@@ -6436,11 +6336,11 @@
 			},
 			"datasets": [
 				{
-					"catalogPath": "\\GEO\\GEO_POINTS",
-					"name": "GEO_POINTS",
+					"catalogPath": "\\GEO\\GEO_LINES",
+					"name": "GEO_LINES",
 					"childrenExpanded": false,
 					"datasetType": "esriDTFeatureClass",
-					"dsId": 76,
+					"dsId": 77,
 					"versioned": false,
 					"canVersion": false,
 					"configurationKeyword": "",
@@ -6465,6 +6365,287 @@
 								"modelName": "OBJECTID"
 							},
 							{
+								"name": "GEOLINEID",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 12,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "GeoLineID",
+								"modelName": "GEOLINEID"
+							},
+							{
+								"name": "QUALIFIER",
+								"type": "esriFieldTypeString",
+								"isNullable": false,
+								"length": 4,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "GeoLine Qualifier",
+								"modelName": "QUALIFIER"
+							},
+							{
+								"name": "CONFIDENCE",
+								"type": "esriFieldTypeString",
+								"isNullable": false,
+								"length": 2,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Confidence",
+								"modelName": "CONFIDENCE"
+							},
+							{
+								"name": "ATTITUDE",
+								"type": "esriFieldTypeString",
+								"isNullable": false,
+								"length": 2,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Attitude",
+								"modelName": "ATTITUDE"
+							},
+							{
+								"name": "GENERATION",
+								"type": "esriFieldTypeString",
+								"isNullable": false,
+								"length": 2,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Generation",
+								"modelName": "GENERATION"
+							},
+							{
+								"name": "NAME",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 500,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Geological Name",
+								"modelName": "NAME"
+							},
+							{
+								"name": "MOVEMENT",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 2,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Fault Movement",
+								"modelName": "MOVEMENT"
+							},
+							{
+								"name": "HWALLDIR",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 2,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "HangWall Direction",
+								"modelName": "HWALLDIR"
+							},
+							{
+								"name": "FOLDTREND",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 2,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Fold Trend",
+								"modelName": "FOLDTREND"
+							},
+							{
+								"name": "FOLDPLUNGE",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 25,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Fold Plunge",
+								"modelName": "FOLDPLUNGE"
+							},
+							{
+								"name": "ARROWDIR",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 2,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Arrow Direction",
+								"modelName": "ARROWDIR"
+							},
+							{
+								"name": "ISBOUNDARY",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 2,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Is Boundary",
+								"modelName": "ISBOUNDARY"
+							},
+							{
+								"name": "CREATORID",
+								"type": "esriFieldTypeString",
+								"isNullable": false,
+								"length": 25,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "CreatorID",
+								"modelName": "CREATORID"
+							},
+							{
+								"name": "EDITORID",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 25,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "EditorID",
+								"modelName": "EDITORID"
+							},
+							{
+								"name": "CREATEDATE",
+								"type": "esriFieldTypeDate",
+								"isNullable": false,
+								"length": 8,
+								"precision": 0,
+								"scale": 0,
+								"editable": false,
+								"aliasName": "Create Date",
+								"modelName": "CREATEDATE"
+							},
+							{
+								"name": "EDITDATE",
+								"type": "esriFieldTypeDate",
+								"isNullable": true,
+								"length": 8,
+								"precision": 0,
+								"scale": 0,
+								"editable": false,
+								"aliasName": "Edit Date",
+								"modelName": "EDITDATE"
+							},
+							{
+								"name": "GSC_SYMBOL",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 12,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "GSC Symbol",
+								"modelName": "FGDC_SYMBOL"
+							},
+							{
+								"name": "SOURCEID",
+								"type": "esriFieldTypeSmallInteger",
+								"isNullable": true,
+								"length": 0,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "SourceID",
+								"modelName": "SOURCEID"
+							},
+							{
+								"name": "GEOEVENT_ID",
+								"type": "esriFieldTypeSmallInteger",
+								"isNullable": true,
+								"length": 0,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Event ID",
+								"modelName": "GEOEVENT_ID"
+							},
+							{
+								"name": "ORIGCODE",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 50,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "ORIGCODE",
+								"modelName": "ORIGCODE"
+							},
+							{
+								"name": "REMARKS",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 500,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Line Remarks",
+								"modelName": "REMARKS"
+							},
+							{
+								"name": "EDITREMARKS",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 500,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Editing Remarks",
+								"modelName": "EDITREMARKS"
+							},
+							{
+								"name": "DISPLAYPUB",
+								"type": "esriFieldTypeSmallInteger",
+								"isNullable": true,
+								"length": 2,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Display In Publication",
+								"modelName": "DISPLAYPUB"
+							},
+							{
+								"name": "GEOLINETYPE",
+								"type": "esriFieldTypeInteger",
+								"isNullable": false,
+								"length": 4,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "GeoLine Type",
+								"modelName": "GEOLINETYPE",
+								"defaultValue": 16
+							},
+							{
+								"name": "IS_OVERPRINT",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 5,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "IS_OVERPRINT",
+								"domain": {
+									"domainName": "OverprintLevel_DID",
+									"fieldType": "esriFieldTypeString",
+									"mergePolicy": "esriMPTDefaultValue",
+									"splitPolicy": "esriSPTDuplicate",
+									"description": "Overprint Levels",
+									"codedValues": [
+										{
+											"name": "Level 1",
+											"code": "OP1"
+										},
+										{
+											"name": "Level 2",
+											"code": "OP2"
+										},
+										{
+											"name": "Level 3",
+											"code": "OP3"
+										},
+										{
+											"name": "Level 4",
+											"code": "OP4"
+										},
+										{
+											"name": "Level 5",
+											"code": "OP5"
+										}
+									]
+								}
+							},
+							{
 								"name": "Shape",
 								"type": "esriFieldTypeGeometry",
 								"isNullable": true,
@@ -6474,7 +6655,7 @@
 								"required": true,
 								"geometryDef": {
 									"avgNumPoints": 0,
-									"geometryType": "esriGeometryPoint",
+									"geometryType": "esriGeometryPolyline",
 									"hasM": false,
 									"hasZ": true,
 									"spatialReference": {
@@ -6484,6 +6665,1416 @@
 								},
 								"aliasName": "Shape",
 								"modelName": "Shape"
+							},
+							{
+								"name": "Shape_Length",
+								"type": "esriFieldTypeDouble",
+								"isNullable": true,
+								"length": 8,
+								"precision": 0,
+								"scale": 0,
+								"required": true,
+								"editable": false,
+								"aliasName": "Shape_Length"
+							}
+						]
+					},
+					"indexes": {
+						"indexArray": [
+							{
+								"name": "FDO_OBJECTID",
+								"isUnique": true,
+								"isAscending": true,
+								"fields": {
+									"fieldArray": [
+										{
+											"name": "OBJECTID",
+											"type": "esriFieldTypeOID",
+											"isNullable": false,
+											"length": 4,
+											"precision": 0,
+											"scale": 0,
+											"required": true,
+											"editable": false,
+											"aliasName": "OBJECTID",
+											"modelName": "OBJECTID"
+										}
+									]
+								}
+							},
+							{
+								"name": "FDO_Shape",
+								"isUnique": false,
+								"isAscending": true,
+								"fields": {
+									"fieldArray": [
+										{
+											"name": "Shape",
+											"type": "esriFieldTypeGeometry",
+											"isNullable": true,
+											"length": 0,
+											"precision": 0,
+											"scale": 0,
+											"required": true,
+											"geometryDef": {
+												"avgNumPoints": 0,
+												"geometryType": "esriGeometryPolyline",
+												"hasM": false,
+												"hasZ": true,
+												"spatialReference": {
+													"wkid": null
+												},
+												"gridSize0": 0
+											},
+											"aliasName": "Shape",
+											"modelName": "Shape"
+										}
+									]
+								}
+							},
+							{
+								"name": "G77GEOLINEID",
+								"isUnique": false,
+								"isAscending": true,
+								"fields": {
+									"fieldArray": [
+										{
+											"name": "GEOLINEID",
+											"type": "esriFieldTypeString",
+											"isNullable": true,
+											"length": 12,
+											"precision": 0,
+											"scale": 0,
+											"aliasName": "GeoLineID",
+											"modelName": "GEOLINEID"
+										}
+									]
+								}
+							},
+							{
+								"name": "GDB_77_GEOEVENT_ID",
+								"isUnique": false,
+								"isAscending": true,
+								"fields": {
+									"fieldArray": [
+										{
+											"name": "GEOEVENT_ID",
+											"type": "esriFieldTypeSmallInteger",
+											"isNullable": true,
+											"length": 0,
+											"precision": 0,
+											"scale": 0,
+											"aliasName": "Event ID",
+											"modelName": "GEOEVENT_ID"
+										}
+									]
+								}
+							},
+							{
+								"name": "GDB_77_SOURCEID",
+								"isUnique": false,
+								"isAscending": true,
+								"fields": {
+									"fieldArray": [
+										{
+											"name": "SOURCEID",
+											"type": "esriFieldTypeSmallInteger",
+											"isNullable": true,
+											"length": 0,
+											"precision": 0,
+											"scale": 0,
+											"aliasName": "SourceID",
+											"modelName": "SOURCEID"
+										}
+									]
+								}
+							}
+						]
+					},
+					"clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+					"extClsId": "",
+					"relationshipClassNames": {
+						"names": []
+					},
+					"aliasName": "Geolines",
+					"modelName": "",
+					"hasGlobalID": false,
+					"globalIdFieldName": "",
+					"rasterFieldName": "",
+					"extensionProperties": {
+						"type": "PropertySet",
+						"propertySetItems": []
+					},
+					"subtypeFieldName": "GEOLINETYPE",
+					"defaultSubtypeCode": 16,
+					"subtypes": [
+						{
+							"subtypeName": "overprint",
+							"subtypeCode": 19,
+							"fieldInfos": [
+								{
+									"fieldName": "GEOLINEID",
+									"domainName": "",
+									"defaultValue": "196001029999"
+								},
+								{
+									"fieldName": "QUALIFIER",
+									"domainName": "Qualif_overprint_SID",
+									"defaultValue": "6001"
+								},
+								{
+									"fieldName": "CONFIDENCE",
+									"domainName": "Confid_SID",
+									"defaultValue": "02"
+								},
+								{
+									"fieldName": "ATTITUDE",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "GENERATION",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "MOVEMENT",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "HWALLDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "FOLDTREND",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ARROWDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ISBOUNDARY",
+									"domainName": "Boundary_DID",
+									"defaultValue": "02"
+								},
+								{
+									"fieldName": "CREATORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "EDITORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "GSC_SYMBOL",
+									"domainName": "",
+									"defaultValue": "01.01.03"
+								},
+								{
+									"fieldName": "SOURCEID",
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
+								},
+								{
+									"fieldName": "DISPLAYPUB",
+									"domainName": "BooleanTruth_DID",
+									"defaultValue": 1
+								}
+							]
+						},
+						{
+							"subtypeName": "limit",
+							"subtypeCode": 18,
+							"fieldInfos": [
+								{
+									"fieldName": "GEOLINEID",
+									"domainName": "",
+									"defaultValue": "185056999999"
+								},
+								{
+									"fieldName": "QUALIFIER",
+									"domainName": "Qualif_limit_SID",
+									"defaultValue": "5056"
+								},
+								{
+									"fieldName": "CONFIDENCE",
+									"domainName": "Confid_SID",
+									"defaultValue": "02"
+								},
+								{
+									"fieldName": "ATTITUDE",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "GENERATION",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "MOVEMENT",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "HWALLDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "FOLDTREND",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ARROWDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ISBOUNDARY",
+									"domainName": "Boundary_DID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "CREATORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "EDITORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "GSC_SYMBOL",
+									"domainName": "",
+									"defaultValue": "19.03.06"
+								},
+								{
+									"fieldName": "SOURCEID",
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
+								},
+								{
+									"fieldName": "DISPLAYPUB",
+									"domainName": "BooleanTruth_DID",
+									"defaultValue": 1
+								}
+							]
+						},
+						{
+							"subtypeName": "trace",
+							"subtypeCode": 17,
+							"fieldInfos": [
+								{
+									"fieldName": "GEOLINEID",
+									"domainName": "",
+									"defaultValue": "175025999999"
+								},
+								{
+									"fieldName": "QUALIFIER",
+									"domainName": "Qualif_trace_SID",
+									"defaultValue": "5031"
+								},
+								{
+									"fieldName": "CONFIDENCE",
+									"domainName": "Confid_SID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "ATTITUDE",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "GENERATION",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "MOVEMENT",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "HWALLDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "FOLDTREND",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ARROWDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ISBOUNDARY",
+									"domainName": "Boundary_DID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "CREATORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "EDITORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "GSC_SYMBOL",
+									"domainName": "",
+									"defaultValue": "01.01.11"
+								},
+								{
+									"fieldName": "SOURCEID",
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
+								},
+								{
+									"fieldName": "DISPLAYPUB",
+									"domainName": "BooleanTruth_DID",
+									"defaultValue": 1
+								}
+							]
+						},
+						{
+							"subtypeName": "isograde",
+							"subtypeCode": 20,
+							"fieldInfos": [
+								{
+									"fieldName": "GEOLINEID",
+									"domainName": "",
+									"defaultValue": "207004029999"
+								},
+								{
+									"fieldName": "QUALIFIER",
+									"domainName": "Qualif_isograd_SID",
+									"defaultValue": "7004"
+								},
+								{
+									"fieldName": "CONFIDENCE",
+									"domainName": "Confid_SID",
+									"defaultValue": "02"
+								},
+								{
+									"fieldName": "ATTITUDE",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "GENERATION",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "MOVEMENT",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "HWALLDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "FOLDTREND",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ARROWDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ISBOUNDARY",
+									"domainName": "Boundary_DID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "CREATORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "EDITORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "GSC_SYMBOL",
+									"domainName": "",
+									"defaultValue": "01.01.11"
+								},
+								{
+									"fieldName": "SOURCEID",
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
+								},
+								{
+									"fieldName": "DISPLAYPUB",
+									"domainName": "BooleanTruth_DID",
+									"defaultValue": 1
+								}
+							]
+						},
+						{
+							"subtypeName": "contact",
+							"subtypeCode": 10,
+							"fieldInfos": [
+								{
+									"fieldName": "GEOLINEID",
+									"domainName": "",
+									"defaultValue": "101001019999"
+								},
+								{
+									"fieldName": "QUALIFIER",
+									"domainName": "Qualif_contact_SID",
+									"defaultValue": "1001"
+								},
+								{
+									"fieldName": "CONFIDENCE",
+									"domainName": "Confid_SID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "ATTITUDE",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "GENERATION",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "MOVEMENT",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "HWALLDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "FOLDTREND",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ARROWDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ISBOUNDARY",
+									"domainName": "Boundary_DID",
+									"defaultValue": "02"
+								},
+								{
+									"fieldName": "CREATORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "EDITORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "GSC_SYMBOL",
+									"domainName": "",
+									"defaultValue": "01.01.01"
+								},
+								{
+									"fieldName": "SOURCEID",
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
+								},
+								{
+									"fieldName": "DISPLAYPUB",
+									"domainName": "BooleanTruth_DID",
+									"defaultValue": 1
+								}
+							]
+						},
+						{
+							"subtypeName": "fault",
+							"subtypeCode": 11,
+							"fieldInfos": [
+								{
+									"fieldName": "GEOLINEID",
+									"domainName": "",
+									"defaultValue": "112001010188"
+								},
+								{
+									"fieldName": "QUALIFIER",
+									"domainName": "Qualif_fault_SID",
+									"defaultValue": "2001"
+								},
+								{
+									"fieldName": "CONFIDENCE",
+									"domainName": "Confid_SID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "ATTITUDE",
+									"domainName": "Attitude_SID",
+									"defaultValue": "66"
+								},
+								{
+									"fieldName": "GENERATION",
+									"domainName": "Generation_SID",
+									"defaultValue": "88"
+								},
+								{
+									"fieldName": "MOVEMENT",
+									"domainName": "Fault_move_SID",
+									"defaultValue": "66"
+								},
+								{
+									"fieldName": "HWALLDIR",
+									"domainName": "Fault_direct_SID",
+									"defaultValue": "66"
+								},
+								{
+									"fieldName": "FOLDTREND",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ARROWDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ISBOUNDARY",
+									"domainName": "Boundary_DID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "CREATORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "EDITORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "GSC_SYMBOL",
+									"domainName": "",
+									"defaultValue": "02.02.01"
+								},
+								{
+									"fieldName": "SOURCEID",
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
+								},
+								{
+									"fieldName": "DISPLAYPUB",
+									"domainName": "BooleanTruth_DID",
+									"defaultValue": 1
+								}
+							]
+						},
+						{
+							"subtypeName": "fold",
+							"subtypeCode": 14,
+							"fieldInfos": [
+								{
+									"fieldName": "GEOLINEID",
+									"domainName": "",
+									"defaultValue": "143001010188"
+								},
+								{
+									"fieldName": "QUALIFIER",
+									"domainName": "Qualif_fold_SID",
+									"defaultValue": "3001"
+								},
+								{
+									"fieldName": "CONFIDENCE",
+									"domainName": "Confid_SID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "ATTITUDE",
+									"domainName": "Attitude_SID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "GENERATION",
+									"domainName": "Generation_SID",
+									"defaultValue": "88"
+								},
+								{
+									"fieldName": "MOVEMENT",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "HWALLDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "FOLDTREND",
+									"domainName": "Fold_direct_SID",
+									"defaultValue": "66"
+								},
+								{
+									"fieldName": "ARROWDIR",
+									"domainName": "Fold_direct_SID",
+									"defaultValue": "66"
+								},
+								{
+									"fieldName": "ISBOUNDARY",
+									"domainName": "Boundary_DID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "CREATORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "EDITORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "GSC_SYMBOL",
+									"domainName": "",
+									"defaultValue": "05.01.01"
+								},
+								{
+									"fieldName": "SOURCEID",
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
+								},
+								{
+									"fieldName": "DISPLAYPUB",
+									"domainName": "BooleanTruth_DID",
+									"defaultValue": 1
+								}
+							]
+						},
+						{
+							"subtypeName": "unit construct line",
+							"subtypeCode": 16,
+							"fieldInfos": [
+								{
+									"fieldName": "GEOLINEID",
+									"domainName": "",
+									"defaultValue": "165001999999"
+								},
+								{
+									"fieldName": "QUALIFIER",
+									"domainName": "Qualif_construct_SID",
+									"defaultValue": "5001"
+								},
+								{
+									"fieldName": "CONFIDENCE",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ATTITUDE",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "GENERATION",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "MOVEMENT",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "HWALLDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "FOLDTREND",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ARROWDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ISBOUNDARY",
+									"domainName": "Boundary_DID",
+									"defaultValue": "02"
+								},
+								{
+									"fieldName": "CREATORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "EDITORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "GSC_SYMBOL",
+									"domainName": "",
+									"defaultValue": "31.28"
+								},
+								{
+									"fieldName": "SOURCEID",
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
+								},
+								{
+									"fieldName": "DISPLAYPUB",
+									"domainName": "BooleanTruth_DID",
+									"defaultValue": 1
+								}
+							]
+						},
+						{
+							"subtypeName": "thin lithology",
+							"subtypeCode": 15,
+							"fieldInfos": [
+								{
+									"fieldName": "GEOLINEID",
+									"domainName": "",
+									"defaultValue": "154001019901"
+								},
+								{
+									"fieldName": "QUALIFIER",
+									"domainName": "Qualif_ThinLitho_SID",
+									"defaultValue": "4006"
+								},
+								{
+									"fieldName": "CONFIDENCE",
+									"domainName": "Confid_SID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "ATTITUDE",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "GENERATION",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "MOVEMENT",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "HWALLDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "FOLDTREND",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ARROWDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ISBOUNDARY",
+									"domainName": "Boundary_DID",
+									"defaultValue": "02"
+								},
+								{
+									"fieldName": "CREATORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "EDITORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "GSC_SYMBOL",
+									"domainName": "",
+									"defaultValue": "01.03.01"
+								},
+								{
+									"fieldName": "SOURCEID",
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
+								},
+								{
+									"fieldName": "DISPLAYPUB",
+									"domainName": "BooleanTruth_DID",
+									"defaultValue": 1
+								}
+							]
+						},
+						{
+							"subtypeName": "shear",
+							"subtypeCode": 12,
+							"fieldInfos": [
+								{
+									"fieldName": "GEOLINEID",
+									"domainName": "",
+									"defaultValue": "122050010188"
+								},
+								{
+									"fieldName": "QUALIFIER",
+									"domainName": "Qualif_shear_SID",
+									"defaultValue": "2050"
+								},
+								{
+									"fieldName": "CONFIDENCE",
+									"domainName": "Confid_SID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "ATTITUDE",
+									"domainName": "Attitude_SID",
+									"defaultValue": "66"
+								},
+								{
+									"fieldName": "GENERATION",
+									"domainName": "Generation_SID",
+									"defaultValue": "88"
+								},
+								{
+									"fieldName": "MOVEMENT",
+									"domainName": "Fault_move_SID",
+									"defaultValue": "66"
+								},
+								{
+									"fieldName": "HWALLDIR",
+									"domainName": "Fault_direct_SID",
+									"defaultValue": "66"
+								},
+								{
+									"fieldName": "FOLDTREND",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ARROWDIR",
+									"domainName": "NA_DID",
+									"defaultValue": "99"
+								},
+								{
+									"fieldName": "ISBOUNDARY",
+									"domainName": "Boundary_DID",
+									"defaultValue": "01"
+								},
+								{
+									"fieldName": "CREATORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "EDITORID",
+									"domainName": "Participant_PID"
+								},
+								{
+									"fieldName": "GSC_SYMBOL",
+									"domainName": "",
+									"defaultValue": "02.02.01"
+								},
+								{
+									"fieldName": "SOURCEID",
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
+								},
+								{
+									"fieldName": "DISPLAYPUB",
+									"domainName": "BooleanTruth_DID",
+									"defaultValue": 1
+								}
+							]
+						}
+					],
+					"controllerMemberships": [],
+					"editorTrackingEnabled": false,
+					"creatorFieldName": "",
+					"createdAtFieldName": "",
+					"lastEditorFieldName": "",
+					"editedAtFieldName": "",
+					"isTimeInUTC": true,
+					"catalogID": "{34151A89-B16A-4F75-A88B-69045D4596C5}",
+					"fieldFilteringEnabled": false,
+					"attributeRules": [],
+					"featureType": "esriFTSimple",
+					"shapeType": "esriGeometryPolyline",
+					"shapeFieldName": "Shape",
+					"hasM": false,
+					"hasZ": true,
+					"hasSpatialIndex": true,
+					"areaFieldName": "",
+					"lengthFieldName": "Shape_Length",
+					"extent": {
+						"xmin": "NaN",
+						"ymin": "NaN",
+						"xmax": "NaN",
+						"ymax": "NaN",
+						"spatialReference": {
+							"wkid": null
+						}
+					},
+					"spatialReference": {
+						"wkid": null
+					},
+					"splitModel": "esriSMUpdateInsert"
+				},
+				{
+					"catalogPath": "\\GEO\\GEO_POLYS",
+					"name": "GEO_POLYS",
+					"childrenExpanded": false,
+					"datasetType": "esriDTFeatureClass",
+					"dsId": 74,
+					"versioned": false,
+					"canVersion": false,
+					"configurationKeyword": "",
+					"requiredGeodatabaseClientVersion": "10.0",
+					"changeTracked": false,
+					"replicaTracked": false,
+					"hasOID": true,
+					"hasOID64": false,
+					"oidFieldName": "OBJECTID",
+					"fields": {
+						"fieldArray": [
+							{
+								"name": "OBJECTID",
+								"type": "esriFieldTypeOID",
+								"isNullable": false,
+								"length": 4,
+								"precision": 0,
+								"scale": 0,
+								"required": true,
+								"editable": false,
+								"aliasName": "OBJECTID",
+								"modelName": "OBJECTID"
+							},
+							{
+								"name": "LABELID",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 10,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Label",
+								"modelName": "LABELID",
+								"domain": {
+									"domainName": "MapUnit_PID",
+									"fieldType": "esriFieldTypeString",
+									"mergePolicy": "esriMPTDefaultValue",
+									"splitPolicy": "esriSPTDuplicate",
+									"description": "Project specific values for MapUnit",
+									"codedValues": []
+								}
+							},
+							{
+								"name": "SOURCEID",
+								"type": "esriFieldTypeSmallInteger",
+								"isNullable": true,
+								"length": 0,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "SourceID",
+								"modelName": "SRCREFID"
+							},
+							{
+								"name": "REMARKS",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 500,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Remarks",
+								"modelName": "REMARKS"
+							},
+							{
+								"name": "CREATORID",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 25,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "CreatorID",
+								"modelName": "CREATORID",
+								"domain": {
+									"domainName": "Participant_PID",
+									"fieldType": "esriFieldTypeString",
+									"mergePolicy": "esriMPTDefaultValue",
+									"splitPolicy": "esriSPTDuplicate",
+									"description": "Project specific values for Participant",
+									"codedValues": []
+								}
+							},
+							{
+								"name": "CREATEDATE",
+								"type": "esriFieldTypeDate",
+								"isNullable": true,
+								"length": 8,
+								"precision": 0,
+								"scale": 0,
+								"editable": false,
+								"aliasName": "Create Date",
+								"modelName": "CREATEDATE"
+							},
+							{
+								"name": "EDITORID",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 25,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "EditorID",
+								"modelName": "EDITORID",
+								"domain": {
+									"domainName": "Participant_PID",
+									"fieldType": "esriFieldTypeString",
+									"mergePolicy": "esriMPTDefaultValue",
+									"splitPolicy": "esriSPTDuplicate",
+									"description": "Project specific values for Participant",
+									"codedValues": []
+								}
+							},
+							{
+								"name": "EDITDATE",
+								"type": "esriFieldTypeDate",
+								"isNullable": true,
+								"length": 8,
+								"precision": 0,
+								"scale": 0,
+								"editable": false,
+								"aliasName": "Edit Date",
+								"modelName": "EDITDATE"
+							},
+							{
+								"name": "GSC_SYMBOL",
+								"type": "esriFieldTypeString",
+								"isNullable": true,
+								"length": 15,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "GSC Symbol"
+							},
+							{
+								"name": "GEOEVENT_ID",
+								"type": "esriFieldTypeInteger",
+								"isNullable": true,
+								"length": 4,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "GEOEVENT_ID"
+							},
+							{
+								"name": "Shape",
+								"type": "esriFieldTypeGeometry",
+								"isNullable": true,
+								"length": 0,
+								"precision": 0,
+								"scale": 0,
+								"required": true,
+								"geometryDef": {
+									"avgNumPoints": 0,
+									"geometryType": "esriGeometryPolygon",
+									"hasM": false,
+									"hasZ": false,
+									"spatialReference": {
+										"wkid": null
+									},
+									"gridSize0": 0
+								},
+								"aliasName": "Shape",
+								"modelName": "Shape"
+							},
+							{
+								"name": "Shape_Length",
+								"type": "esriFieldTypeDouble",
+								"isNullable": true,
+								"length": 8,
+								"precision": 0,
+								"scale": 0,
+								"required": true,
+								"editable": false,
+								"aliasName": "Shape_Length"
+							},
+							{
+								"name": "Shape_Area",
+								"type": "esriFieldTypeDouble",
+								"isNullable": true,
+								"length": 8,
+								"precision": 0,
+								"scale": 0,
+								"required": true,
+								"editable": false,
+								"aliasName": "Shape_Area"
+							}
+						]
+					},
+					"indexes": {
+						"indexArray": [
+							{
+								"name": "FDO_OBJECTID",
+								"isUnique": true,
+								"isAscending": true,
+								"fields": {
+									"fieldArray": [
+										{
+											"name": "OBJECTID",
+											"type": "esriFieldTypeOID",
+											"isNullable": false,
+											"length": 4,
+											"precision": 0,
+											"scale": 0,
+											"required": true,
+											"editable": false,
+											"aliasName": "OBJECTID",
+											"modelName": "OBJECTID"
+										}
+									]
+								}
+							},
+							{
+								"name": "FDO_Shape",
+								"isUnique": false,
+								"isAscending": true,
+								"fields": {
+									"fieldArray": [
+										{
+											"name": "Shape",
+											"type": "esriFieldTypeGeometry",
+											"isNullable": true,
+											"length": 0,
+											"precision": 0,
+											"scale": 0,
+											"required": true,
+											"geometryDef": {
+												"avgNumPoints": 0,
+												"geometryType": "esriGeometryPolygon",
+												"hasM": false,
+												"hasZ": false,
+												"spatialReference": {
+													"wkid": null
+												},
+												"gridSize0": 0
+											},
+											"aliasName": "Shape",
+											"modelName": "Shape"
+										}
+									]
+								}
+							},
+							{
+								"name": "G74LABELID",
+								"isUnique": false,
+								"isAscending": true,
+								"fields": {
+									"fieldArray": [
+										{
+											"name": "LABELID",
+											"type": "esriFieldTypeString",
+											"isNullable": true,
+											"length": 10,
+											"precision": 0,
+											"scale": 0,
+											"aliasName": "Label",
+											"modelName": "LABELID",
+											"domain": {
+												"domainName": "MapUnit_PID",
+												"fieldType": "esriFieldTypeString",
+												"mergePolicy": "esriMPTDefaultValue",
+												"splitPolicy": "esriSPTDuplicate",
+												"description": "Project specific values for MapUnit",
+												"codedValues": []
+											}
+										}
+									]
+								}
+							},
+							{
+								"name": "GDB_74_SOURCEID",
+								"isUnique": false,
+								"isAscending": true,
+								"fields": {
+									"fieldArray": [
+										{
+											"name": "SOURCEID",
+											"type": "esriFieldTypeSmallInteger",
+											"isNullable": true,
+											"length": 0,
+											"precision": 0,
+											"scale": 0,
+											"aliasName": "SourceID",
+											"modelName": "SRCREFID"
+										}
+									]
+								}
+							}
+						]
+					},
+					"clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+					"extClsId": "",
+					"relationshipClassNames": {
+						"names": []
+					},
+					"aliasName": "Map Units",
+					"modelName": "",
+					"hasGlobalID": false,
+					"globalIdFieldName": "",
+					"rasterFieldName": "",
+					"extensionProperties": {
+						"type": "PropertySet",
+						"propertySetItems": []
+					},
+					"controllerMemberships": [],
+					"editorTrackingEnabled": false,
+					"creatorFieldName": "",
+					"createdAtFieldName": "",
+					"lastEditorFieldName": "",
+					"editedAtFieldName": "",
+					"isTimeInUTC": true,
+					"catalogID": "{1B495AAF-DC82-41C9-AA79-865775874353}",
+					"fieldFilteringEnabled": false,
+					"attributeRules": [],
+					"featureType": "esriFTSimple",
+					"shapeType": "esriGeometryPolygon",
+					"shapeFieldName": "Shape",
+					"hasM": false,
+					"hasZ": false,
+					"hasSpatialIndex": true,
+					"areaFieldName": "Shape_Area",
+					"lengthFieldName": "Shape_Length",
+					"extent": {
+						"xmin": "NaN",
+						"ymin": "NaN",
+						"xmax": "NaN",
+						"ymax": "NaN",
+						"spatialReference": {
+							"wkid": null
+						}
+					},
+					"spatialReference": {
+						"wkid": null
+					},
+					"splitModel": "esriSMUpdateInsert"
+				},
+				{
+					"catalogPath": "\\GEO\\LABELS_GEO_POLYS",
+					"name": "LABELS_GEO_POLYS",
+					"childrenExpanded": false,
+					"datasetType": "esriDTRelationshipClass",
+					"dsId": 80,
+					"versioned": false,
+					"canVersion": false,
+					"configurationKeyword": "",
+					"requiredGeodatabaseClientVersion": "10.0",
+					"changeTracked": false,
+					"replicaTracked": false,
+					"hasOID": false,
+					"hasOID64": false,
+					"oidFieldName": "",
+					"fields": {
+						"fieldArray": []
+					},
+					"indexes": {
+						"indexArray": []
+					},
+					"clsId": "",
+					"extClsId": "",
+					"relationshipClassNames": {
+						"names": []
+					},
+					"aliasName": "",
+					"modelName": "",
+					"hasGlobalID": false,
+					"globalIdFieldName": "",
+					"rasterFieldName": "",
+					"extensionProperties": {
+						"type": "PropertySet",
+						"propertySetItems": []
+					},
+					"controllerMemberships": [],
+					"editorTrackingEnabled": false,
+					"creatorFieldName": "",
+					"createdAtFieldName": "",
+					"lastEditorFieldName": "",
+					"editedAtFieldName": "",
+					"isTimeInUTC": true,
+					"catalogID": "{D30759F9-2ADF-478A-968B-ECB05D6A3F6C}",
+					"fieldFilteringEnabled": false,
+					"attributeRules": [],
+					"cardinality": "esriRelCardinalityOneToMany",
+					"notification": "esriRelNotificationNone",
+					"isAttributed": false,
+					"isComposite": false,
+					"originClassNames": [
+						{
+							"name": "LABELS"
+						}
+					],
+					"destinationClassNames": [
+						{
+							"name": "GEO_POLYS"
+						}
+					],
+					"keyType": "esriRelKeyTypeSingle",
+					"classKey": "esriRelClassKeyUndefined",
+					"forwardPathLabel": "GEO_POLYS",
+					"backwardPathLabel": "LABELS",
+					"isReflexive": false,
+					"originClassKeys": [
+						{
+							"datasetType": "RelationshipClassKey",
+							"objectKeyName": "LABELID",
+							"classKeyName": "",
+							"keyRole": "esriRelKeyRoleOriginPrimary"
+						},
+						{
+							"datasetType": "RelationshipClassKey",
+							"objectKeyName": "LABELID",
+							"classKeyName": "",
+							"keyRole": "esriRelKeyRoleOriginForeign"
+						}
+					],
+					"relationshipRules": [],
+					"isAttachmentRelationship": false
+				},
+				{
+					"catalogPath": "\\GEO\\GEO_POINTS",
+					"name": "GEO_POINTS",
+					"childrenExpanded": false,
+					"datasetType": "esriDTFeatureClass",
+					"dsId": 75,
+					"versioned": false,
+					"canVersion": false,
+					"configurationKeyword": "",
+					"requiredGeodatabaseClientVersion": "10.0",
+					"changeTracked": false,
+					"replicaTracked": false,
+					"hasOID": true,
+					"hasOID64": false,
+					"oidFieldName": "OBJECTID",
+					"fields": {
+						"fieldArray": [
+							{
+								"name": "OBJECTID",
+								"type": "esriFieldTypeOID",
+								"isNullable": false,
+								"length": 4,
+								"precision": 0,
+								"scale": 0,
+								"required": true,
+								"editable": false,
+								"aliasName": "OBJECTID",
+								"modelName": "OBJECTID"
 							},
 							{
 								"name": "GEOPOINTID",
@@ -6679,9 +8270,9 @@
 							},
 							{
 								"name": "SOURCEID",
-								"type": "esriFieldTypeString",
+								"type": "esriFieldTypeSmallInteger",
 								"isNullable": true,
-								"length": 15,
+								"length": 0,
 								"precision": 0,
 								"scale": 0,
 								"aliasName": "SourceID",
@@ -6757,6 +8348,27 @@
 								"aliasName": "GeoPoint Type",
 								"modelName": "GEOPOINTTYPE",
 								"defaultValue": 1
+							},
+							{
+								"name": "Shape",
+								"type": "esriFieldTypeGeometry",
+								"isNullable": true,
+								"length": 0,
+								"precision": 0,
+								"scale": 0,
+								"required": true,
+								"geometryDef": {
+									"avgNumPoints": 0,
+									"geometryType": "esriGeometryPoint",
+									"hasM": false,
+									"hasZ": true,
+									"spatialReference": {
+										"wkid": null
+									},
+									"gridSize0": 0
+								},
+								"aliasName": "Shape",
+								"modelName": "Shape"
 							}
 						]
 					},
@@ -6814,7 +8426,26 @@
 								}
 							},
 							{
-								"name": "G76F_STRUCID",
+								"name": "G75GEOPOINTID",
+								"isUnique": false,
+								"isAscending": true,
+								"fields": {
+									"fieldArray": [
+										{
+											"name": "GEOPOINTID",
+											"type": "esriFieldTypeString",
+											"isNullable": true,
+											"length": 13,
+											"precision": 0,
+											"scale": 0,
+											"aliasName": "GeopointID",
+											"modelName": "GEOPOINTID"
+										}
+									]
+								}
+							},
+							{
+								"name": "G75F_STRUCID",
 								"isUnique": false,
 								"isAscending": true,
 								"fields": {
@@ -6833,39 +8464,20 @@
 								}
 							},
 							{
-								"name": "G76SOURCEID",
+								"name": "GDB_75_SOURCEID",
 								"isUnique": false,
 								"isAscending": true,
 								"fields": {
 									"fieldArray": [
 										{
 											"name": "SOURCEID",
-											"type": "esriFieldTypeString",
+											"type": "esriFieldTypeSmallInteger",
 											"isNullable": true,
-											"length": 15,
+											"length": 0,
 											"precision": 0,
 											"scale": 0,
 											"aliasName": "SourceID",
 											"modelName": "SRCREFID_"
-										}
-									]
-								}
-							},
-							{
-								"name": "G76GEOPOINTID",
-								"isUnique": false,
-								"isAscending": true,
-								"fields": {
-									"fieldArray": [
-										{
-											"name": "GEOPOINTID",
-											"type": "esriFieldTypeString",
-											"isNullable": true,
-											"length": 13,
-											"precision": 0,
-											"scale": 0,
-											"aliasName": "GeopointID",
-											"modelName": "GEOPOINTID"
 										}
 									]
 								}
@@ -6948,7 +8560,8 @@
 								},
 								{
 									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
 								},
 								{
 									"fieldName": "DISPLAY_FROM",
@@ -7026,7 +8639,8 @@
 								},
 								{
 									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
 								},
 								{
 									"fieldName": "DISPLAY_FROM",
@@ -7104,7 +8718,8 @@
 								},
 								{
 									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
+									"domainName": "SourceRef_PID",
+									"defaultValue": null
 								},
 								{
 									"fieldName": "DISPLAY_FROM",
@@ -7129,7 +8744,7 @@
 					"lastEditorFieldName": "",
 					"editedAtFieldName": "",
 					"isTimeInUTC": true,
-					"catalogID": "{2238B910-78DC-49D9-8365-1D5DAE8DA8F9}",
+					"catalogID": "{6F7F1951-A60A-4D3F-AFA6-FD7E6D013E53}",
 					"fieldFilteringEnabled": false,
 					"attributeRules": [],
 					"featureType": "esriFTSimple",
@@ -7155,11 +8770,11 @@
 					"splitModel": "esriSMUpdateInsert"
 				},
 				{
-					"catalogPath": "\\GEO\\GEO_LINES",
-					"name": "GEO_LINES",
+					"catalogPath": "\\GEO\\LABELS",
+					"name": "LABELS",
 					"childrenExpanded": false,
 					"datasetType": "esriDTFeatureClass",
-					"dsId": 77,
+					"dsId": 76,
 					"versioned": false,
 					"canVersion": false,
 					"configurationKeyword": "",
@@ -7182,1317 +8797,11 @@
 								"editable": false,
 								"aliasName": "OBJECTID",
 								"modelName": "OBJECTID"
-							},
-							{
-								"name": "Shape",
-								"type": "esriFieldTypeGeometry",
-								"isNullable": true,
-								"length": 0,
-								"precision": 0,
-								"scale": 0,
-								"required": true,
-								"geometryDef": {
-									"avgNumPoints": 0,
-									"geometryType": "esriGeometryPolyline",
-									"hasM": false,
-									"hasZ": true,
-									"spatialReference": {
-										"wkid": null
-									},
-									"gridSize0": 0
-								},
-								"aliasName": "Shape",
-								"modelName": "Shape"
-							},
-							{
-								"name": "GEOLINEID",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 12,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "GeoLineID",
-								"modelName": "GEOLINEID"
-							},
-							{
-								"name": "QUALIFIER",
-								"type": "esriFieldTypeString",
-								"isNullable": false,
-								"length": 4,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "GeoLine Qualifier",
-								"modelName": "QUALIFIER"
-							},
-							{
-								"name": "CONFIDENCE",
-								"type": "esriFieldTypeString",
-								"isNullable": false,
-								"length": 2,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Confidence",
-								"modelName": "CONFIDENCE"
-							},
-							{
-								"name": "ATTITUDE",
-								"type": "esriFieldTypeString",
-								"isNullable": false,
-								"length": 2,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Attitude",
-								"modelName": "ATTITUDE"
-							},
-							{
-								"name": "GENERATION",
-								"type": "esriFieldTypeString",
-								"isNullable": false,
-								"length": 2,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Generation",
-								"modelName": "GENERATION"
-							},
-							{
-								"name": "NAME",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 500,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Geological Name",
-								"modelName": "NAME"
-							},
-							{
-								"name": "MOVEMENT",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 2,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Fault Movement",
-								"modelName": "MOVEMENT"
-							},
-							{
-								"name": "HWALLDIR",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 2,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "HangWall Direction",
-								"modelName": "HWALLDIR"
-							},
-							{
-								"name": "FOLDTREND",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 2,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Fold Trend",
-								"modelName": "FOLDTREND"
-							},
-							{
-								"name": "FOLDPLUNGE",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 25,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Fold Plunge",
-								"modelName": "FOLDPLUNGE"
-							},
-							{
-								"name": "ARROWDIR",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 2,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Arrow Direction",
-								"modelName": "ARROWDIR"
-							},
-							{
-								"name": "ISBOUNDARY",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 2,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Is Boundary",
-								"modelName": "ISBOUNDARY"
-							},
-							{
-								"name": "CREATORID",
-								"type": "esriFieldTypeString",
-								"isNullable": false,
-								"length": 25,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "CreatorID",
-								"modelName": "CREATORID"
-							},
-							{
-								"name": "EDITORID",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 25,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "EditorID",
-								"modelName": "EDITORID"
-							},
-							{
-								"name": "CREATEDATE",
-								"type": "esriFieldTypeDate",
-								"isNullable": false,
-								"length": 8,
-								"precision": 0,
-								"scale": 0,
-								"editable": false,
-								"aliasName": "Create Date",
-								"modelName": "CREATEDATE"
-							},
-							{
-								"name": "EDITDATE",
-								"type": "esriFieldTypeDate",
-								"isNullable": true,
-								"length": 8,
-								"precision": 0,
-								"scale": 0,
-								"editable": false,
-								"aliasName": "Edit Date",
-								"modelName": "EDITDATE"
-							},
-							{
-								"name": "GSC_SYMBOL",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 12,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "GSC Symbol",
-								"modelName": "FGDC_SYMBOL"
-							},
-							{
-								"name": "SOURCEID",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 15,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "SourceID",
-								"modelName": "SOURCEID"
-							},
-							{
-								"name": "GEOEVENT_ID",
-								"type": "esriFieldTypeInteger",
-								"isNullable": true,
-								"length": 4,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Event ID",
-								"modelName": "GEOEVENT_ID"
-							},
-							{
-								"name": "ORIGCODE",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 50,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "ORIGCODE",
-								"modelName": "ORIGCODE"
-							},
-							{
-								"name": "REMARKS",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 500,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Line Remarks",
-								"modelName": "REMARKS"
-							},
-							{
-								"name": "EDITREMARKS",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 500,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Editing Remarks",
-								"modelName": "EDITREMARKS"
-							},
-							{
-								"name": "DISPLAYPUB",
-								"type": "esriFieldTypeSmallInteger",
-								"isNullable": true,
-								"length": 2,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Display In Publication",
-								"modelName": "DISPLAYPUB"
-							},
-							{
-								"name": "GEOLINETYPE",
-								"type": "esriFieldTypeInteger",
-								"isNullable": false,
-								"length": 4,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "GeoLine Type",
-								"modelName": "GEOLINETYPE",
-								"defaultValue": 16
-							},
-							{
-								"name": "Shape_Length",
-								"type": "esriFieldTypeDouble",
-								"isNullable": true,
-								"length": 8,
-								"precision": 0,
-								"scale": 0,
-								"required": true,
-								"editable": false,
-								"aliasName": "Shape_Length"
-							},
-							{
-								"name": "IS_OVERPRINT",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 5,
-								"precision": 0,
-								"scale": 0,
-								"domain": {
-									"domainName": "OverprintLevel_DID",
-									"fieldType": "esriFieldTypeString",
-									"mergePolicy": "esriMPTDefaultValue",
-									"splitPolicy": "esriSPTDuplicate",
-									"description": "Overprint Levels",
-									"codedValues": [
-										{
-											"name": "Level 1",
-											"code": "OP1"
-										},
-										{
-											"name": "Level 2",
-											"code": "OP2"
-										},
-										{
-											"name": "Level 3",
-											"code": "OP3"
-										},
-										{
-											"name": "Level 4",
-											"code": "OP4"
-										},
-										{
-											"name": "Level 5",
-											"code": "OP5"
-										}
-									]
-								}
-							}
-						]
-					},
-					"indexes": {
-						"indexArray": [
-							{
-								"name": "FDO_OBJECTID",
-								"isUnique": true,
-								"isAscending": true,
-								"fields": {
-									"fieldArray": [
-										{
-											"name": "OBJECTID",
-											"type": "esriFieldTypeOID",
-											"isNullable": false,
-											"length": 4,
-											"precision": 0,
-											"scale": 0,
-											"required": true,
-											"editable": false,
-											"aliasName": "OBJECTID",
-											"modelName": "OBJECTID"
-										}
-									]
-								}
-							},
-							{
-								"name": "FDO_Shape",
-								"isUnique": false,
-								"isAscending": true,
-								"fields": {
-									"fieldArray": [
-										{
-											"name": "Shape",
-											"type": "esriFieldTypeGeometry",
-											"isNullable": true,
-											"length": 0,
-											"precision": 0,
-											"scale": 0,
-											"required": true,
-											"geometryDef": {
-												"avgNumPoints": 0,
-												"geometryType": "esriGeometryPolyline",
-												"hasM": false,
-												"hasZ": true,
-												"spatialReference": {
-													"wkid": null
-												},
-												"gridSize0": 0
-											},
-											"aliasName": "Shape",
-											"modelName": "Shape"
-										}
-									]
-								}
-							},
-							{
-								"name": "G77SOURCEID",
-								"isUnique": false,
-								"isAscending": true,
-								"fields": {
-									"fieldArray": [
-										{
-											"name": "SOURCEID",
-											"type": "esriFieldTypeString",
-											"isNullable": true,
-											"length": 15,
-											"precision": 0,
-											"scale": 0,
-											"aliasName": "SourceID",
-											"modelName": "SOURCEID"
-										}
-									]
-								}
-							},
-							{
-								"name": "G77GEOEVENT_ID",
-								"isUnique": false,
-								"isAscending": true,
-								"fields": {
-									"fieldArray": [
-										{
-											"name": "GEOEVENT_ID",
-											"type": "esriFieldTypeInteger",
-											"isNullable": true,
-											"length": 4,
-											"precision": 0,
-											"scale": 0,
-											"aliasName": "Event ID",
-											"modelName": "GEOEVENT_ID"
-										}
-									]
-								}
-							},
-							{
-								"name": "G77GEOLINEID",
-								"isUnique": false,
-								"isAscending": true,
-								"fields": {
-									"fieldArray": [
-										{
-											"name": "GEOLINEID",
-											"type": "esriFieldTypeString",
-											"isNullable": true,
-											"length": 12,
-											"precision": 0,
-											"scale": 0,
-											"aliasName": "GeoLineID",
-											"modelName": "GEOLINEID"
-										}
-									]
-								}
-							}
-						]
-					},
-					"clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
-					"extClsId": "",
-					"relationshipClassNames": {
-						"names": []
-					},
-					"aliasName": "Geolines",
-					"modelName": "",
-					"hasGlobalID": false,
-					"globalIdFieldName": "",
-					"rasterFieldName": "",
-					"extensionProperties": {
-						"type": "PropertySet",
-						"propertySetItems": []
-					},
-					"subtypeFieldName": "GEOLINETYPE",
-					"defaultSubtypeCode": 16,
-					"subtypes": [
-						{
-							"subtypeName": "overprint",
-							"subtypeCode": 19,
-							"fieldInfos": [
-								{
-									"fieldName": "GEOLINEID",
-									"domainName": "",
-									"defaultValue": "196001029999"
-								},
-								{
-									"fieldName": "QUALIFIER",
-									"domainName": "Qualif_overprint_SID",
-									"defaultValue": "6001"
-								},
-								{
-									"fieldName": "CONFIDENCE",
-									"domainName": "Confid_SID",
-									"defaultValue": "02"
-								},
-								{
-									"fieldName": "ATTITUDE",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "GENERATION",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "MOVEMENT",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "HWALLDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "FOLDTREND",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ARROWDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ISBOUNDARY",
-									"domainName": "Boundary_DID",
-									"defaultValue": "02"
-								},
-								{
-									"fieldName": "CREATORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "EDITORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "GSC_SYMBOL",
-									"domainName": "",
-									"defaultValue": "01.01.03"
-								},
-								{
-									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
-								},
-								{
-									"fieldName": "DISPLAYPUB",
-									"domainName": "BooleanTruth_DID",
-									"defaultValue": 1
-								}
-							]
-						},
-						{
-							"subtypeName": "limit",
-							"subtypeCode": 18,
-							"fieldInfos": [
-								{
-									"fieldName": "GEOLINEID",
-									"domainName": "",
-									"defaultValue": "185056999999"
-								},
-								{
-									"fieldName": "QUALIFIER",
-									"domainName": "Qualif_limit_SID",
-									"defaultValue": "5056"
-								},
-								{
-									"fieldName": "CONFIDENCE",
-									"domainName": "Confid_SID",
-									"defaultValue": "02"
-								},
-								{
-									"fieldName": "ATTITUDE",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "GENERATION",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "MOVEMENT",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "HWALLDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "FOLDTREND",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ARROWDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ISBOUNDARY",
-									"domainName": "Boundary_DID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "CREATORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "EDITORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "GSC_SYMBOL",
-									"domainName": "",
-									"defaultValue": "19.03.06"
-								},
-								{
-									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
-								},
-								{
-									"fieldName": "DISPLAYPUB",
-									"domainName": "BooleanTruth_DID",
-									"defaultValue": 1
-								}
-							]
-						},
-						{
-							"subtypeName": "trace",
-							"subtypeCode": 17,
-							"fieldInfos": [
-								{
-									"fieldName": "GEOLINEID",
-									"domainName": "",
-									"defaultValue": "175025999999"
-								},
-								{
-									"fieldName": "QUALIFIER",
-									"domainName": "Qualif_trace_SID",
-									"defaultValue": "5031"
-								},
-								{
-									"fieldName": "CONFIDENCE",
-									"domainName": "Confid_SID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "ATTITUDE",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "GENERATION",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "MOVEMENT",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "HWALLDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "FOLDTREND",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ARROWDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ISBOUNDARY",
-									"domainName": "Boundary_DID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "CREATORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "EDITORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "GSC_SYMBOL",
-									"domainName": "",
-									"defaultValue": "01.01.11"
-								},
-								{
-									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
-								},
-								{
-									"fieldName": "DISPLAYPUB",
-									"domainName": "BooleanTruth_DID",
-									"defaultValue": 1
-								}
-							]
-						},
-						{
-							"subtypeName": "isograde",
-							"subtypeCode": 20,
-							"fieldInfos": [
-								{
-									"fieldName": "GEOLINEID",
-									"domainName": "",
-									"defaultValue": "207004029999"
-								},
-								{
-									"fieldName": "QUALIFIER",
-									"domainName": "Qualif_isograd_SID",
-									"defaultValue": "7004"
-								},
-								{
-									"fieldName": "CONFIDENCE",
-									"domainName": "Confid_SID",
-									"defaultValue": "02"
-								},
-								{
-									"fieldName": "ATTITUDE",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "GENERATION",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "MOVEMENT",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "HWALLDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "FOLDTREND",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ARROWDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ISBOUNDARY",
-									"domainName": "Boundary_DID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "CREATORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "EDITORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "GSC_SYMBOL",
-									"domainName": "",
-									"defaultValue": "01.01.11"
-								},
-								{
-									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
-								},
-								{
-									"fieldName": "DISPLAYPUB",
-									"domainName": "BooleanTruth_DID",
-									"defaultValue": 1
-								}
-							]
-						},
-						{
-							"subtypeName": "contact",
-							"subtypeCode": 10,
-							"fieldInfos": [
-								{
-									"fieldName": "GEOLINEID",
-									"domainName": "",
-									"defaultValue": "101001019999"
-								},
-								{
-									"fieldName": "QUALIFIER",
-									"domainName": "Qualif_contact_SID",
-									"defaultValue": "1001"
-								},
-								{
-									"fieldName": "CONFIDENCE",
-									"domainName": "Confid_SID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "ATTITUDE",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "GENERATION",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "MOVEMENT",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "HWALLDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "FOLDTREND",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ARROWDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ISBOUNDARY",
-									"domainName": "Boundary_DID",
-									"defaultValue": "02"
-								},
-								{
-									"fieldName": "CREATORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "EDITORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "GSC_SYMBOL",
-									"domainName": "",
-									"defaultValue": "01.01.01"
-								},
-								{
-									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
-								},
-								{
-									"fieldName": "DISPLAYPUB",
-									"domainName": "BooleanTruth_DID",
-									"defaultValue": 1
-								}
-							]
-						},
-						{
-							"subtypeName": "fault",
-							"subtypeCode": 11,
-							"fieldInfos": [
-								{
-									"fieldName": "GEOLINEID",
-									"domainName": "",
-									"defaultValue": "112001010188"
-								},
-								{
-									"fieldName": "QUALIFIER",
-									"domainName": "Qualif_fault_SID",
-									"defaultValue": "2001"
-								},
-								{
-									"fieldName": "CONFIDENCE",
-									"domainName": "Confid_SID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "ATTITUDE",
-									"domainName": "Attitude_SID",
-									"defaultValue": "66"
-								},
-								{
-									"fieldName": "GENERATION",
-									"domainName": "Generation_SID",
-									"defaultValue": "88"
-								},
-								{
-									"fieldName": "MOVEMENT",
-									"domainName": "Fault_move_SID",
-									"defaultValue": "66"
-								},
-								{
-									"fieldName": "HWALLDIR",
-									"domainName": "Fault_direct_SID",
-									"defaultValue": "66"
-								},
-								{
-									"fieldName": "FOLDTREND",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ARROWDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ISBOUNDARY",
-									"domainName": "Boundary_DID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "CREATORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "EDITORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "GSC_SYMBOL",
-									"domainName": "",
-									"defaultValue": "02.02.01"
-								},
-								{
-									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
-								},
-								{
-									"fieldName": "DISPLAYPUB",
-									"domainName": "BooleanTruth_DID",
-									"defaultValue": 1
-								}
-							]
-						},
-						{
-							"subtypeName": "fold",
-							"subtypeCode": 14,
-							"fieldInfos": [
-								{
-									"fieldName": "GEOLINEID",
-									"domainName": "",
-									"defaultValue": "143001010188"
-								},
-								{
-									"fieldName": "QUALIFIER",
-									"domainName": "Qualif_fold_SID",
-									"defaultValue": "3001"
-								},
-								{
-									"fieldName": "CONFIDENCE",
-									"domainName": "Confid_SID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "ATTITUDE",
-									"domainName": "Attitude_SID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "GENERATION",
-									"domainName": "Generation_SID",
-									"defaultValue": "88"
-								},
-								{
-									"fieldName": "MOVEMENT",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "HWALLDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "FOLDTREND",
-									"domainName": "Fold_direct_SID",
-									"defaultValue": "66"
-								},
-								{
-									"fieldName": "ARROWDIR",
-									"domainName": "Fold_direct_SID",
-									"defaultValue": "66"
-								},
-								{
-									"fieldName": "ISBOUNDARY",
-									"domainName": "Boundary_DID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "CREATORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "EDITORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "GSC_SYMBOL",
-									"domainName": "",
-									"defaultValue": "05.01.01"
-								},
-								{
-									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
-								},
-								{
-									"fieldName": "DISPLAYPUB",
-									"domainName": "BooleanTruth_DID",
-									"defaultValue": 1
-								}
-							]
-						},
-						{
-							"subtypeName": "unit construct line",
-							"subtypeCode": 16,
-							"fieldInfos": [
-								{
-									"fieldName": "GEOLINEID",
-									"domainName": "",
-									"defaultValue": "165001999999"
-								},
-								{
-									"fieldName": "QUALIFIER",
-									"domainName": "Qualif_construct_SID",
-									"defaultValue": "5001"
-								},
-								{
-									"fieldName": "CONFIDENCE",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ATTITUDE",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "GENERATION",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "MOVEMENT",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "HWALLDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "FOLDTREND",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ARROWDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ISBOUNDARY",
-									"domainName": "Boundary_DID",
-									"defaultValue": "02"
-								},
-								{
-									"fieldName": "CREATORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "EDITORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "GSC_SYMBOL",
-									"domainName": "",
-									"defaultValue": "31.28"
-								},
-								{
-									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
-								},
-								{
-									"fieldName": "DISPLAYPUB",
-									"domainName": "BooleanTruth_DID",
-									"defaultValue": 1
-								}
-							]
-						},
-						{
-							"subtypeName": "thin lithology",
-							"subtypeCode": 15,
-							"fieldInfos": [
-								{
-									"fieldName": "GEOLINEID",
-									"domainName": "",
-									"defaultValue": "154001019901"
-								},
-								{
-									"fieldName": "QUALIFIER",
-									"domainName": "Qualif_ThinLitho_SID",
-									"defaultValue": "4006"
-								},
-								{
-									"fieldName": "CONFIDENCE",
-									"domainName": "Confid_SID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "ATTITUDE",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "GENERATION",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "MOVEMENT",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "HWALLDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "FOLDTREND",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ARROWDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ISBOUNDARY",
-									"domainName": "Boundary_DID",
-									"defaultValue": "02"
-								},
-								{
-									"fieldName": "CREATORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "EDITORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "GSC_SYMBOL",
-									"domainName": "",
-									"defaultValue": "01.03.01"
-								},
-								{
-									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
-								},
-								{
-									"fieldName": "DISPLAYPUB",
-									"domainName": "BooleanTruth_DID",
-									"defaultValue": 1
-								}
-							]
-						},
-						{
-							"subtypeName": "shear",
-							"subtypeCode": 12,
-							"fieldInfos": [
-								{
-									"fieldName": "GEOLINEID",
-									"domainName": "",
-									"defaultValue": "122050010188"
-								},
-								{
-									"fieldName": "QUALIFIER",
-									"domainName": "Qualif_shear_SID",
-									"defaultValue": "2050"
-								},
-								{
-									"fieldName": "CONFIDENCE",
-									"domainName": "Confid_SID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "ATTITUDE",
-									"domainName": "Attitude_SID",
-									"defaultValue": "66"
-								},
-								{
-									"fieldName": "GENERATION",
-									"domainName": "Generation_SID",
-									"defaultValue": "88"
-								},
-								{
-									"fieldName": "MOVEMENT",
-									"domainName": "Fault_move_SID",
-									"defaultValue": "66"
-								},
-								{
-									"fieldName": "HWALLDIR",
-									"domainName": "Fault_direct_SID",
-									"defaultValue": "66"
-								},
-								{
-									"fieldName": "FOLDTREND",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ARROWDIR",
-									"domainName": "NA_DID",
-									"defaultValue": "99"
-								},
-								{
-									"fieldName": "ISBOUNDARY",
-									"domainName": "Boundary_DID",
-									"defaultValue": "01"
-								},
-								{
-									"fieldName": "CREATORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "EDITORID",
-									"domainName": "Participant_PID"
-								},
-								{
-									"fieldName": "GSC_SYMBOL",
-									"domainName": "",
-									"defaultValue": "02.02.01"
-								},
-								{
-									"fieldName": "SOURCEID",
-									"domainName": "SourceRef_PID"
-								},
-								{
-									"fieldName": "DISPLAYPUB",
-									"domainName": "BooleanTruth_DID",
-									"defaultValue": 1
-								}
-							]
-						}
-					],
-					"controllerMemberships": [],
-					"editorTrackingEnabled": false,
-					"creatorFieldName": "",
-					"createdAtFieldName": "",
-					"lastEditorFieldName": "",
-					"editedAtFieldName": "",
-					"isTimeInUTC": true,
-					"catalogID": "{4A40EDA7-BE29-4A9C-9594-73572CB06FDF}",
-					"fieldFilteringEnabled": false,
-					"attributeRules": [],
-					"featureType": "esriFTSimple",
-					"shapeType": "esriGeometryPolyline",
-					"shapeFieldName": "Shape",
-					"hasM": false,
-					"hasZ": true,
-					"hasSpatialIndex": true,
-					"areaFieldName": "",
-					"lengthFieldName": "Shape_Length",
-					"extent": {
-						"xmin": "NaN",
-						"ymin": "NaN",
-						"xmax": "NaN",
-						"ymax": "NaN",
-						"spatialReference": {
-							"wkid": null
-						}
-					},
-					"spatialReference": {
-						"wkid": null
-					},
-					"splitModel": "esriSMUpdateInsert"
-				},
-				{
-					"catalogPath": "\\GEO\\GEO_POLYS",
-					"name": "GEO_POLYS",
-					"childrenExpanded": false,
-					"datasetType": "esriDTFeatureClass",
-					"dsId": 75,
-					"versioned": false,
-					"canVersion": false,
-					"configurationKeyword": "",
-					"requiredGeodatabaseClientVersion": "10.0",
-					"changeTracked": false,
-					"replicaTracked": false,
-					"hasOID": true,
-					"hasOID64": false,
-					"oidFieldName": "OBJECTID",
-					"fields": {
-						"fieldArray": [
-							{
-								"name": "OBJECTID",
-								"type": "esriFieldTypeOID",
-								"isNullable": false,
-								"length": 4,
-								"precision": 0,
-								"scale": 0,
-								"required": true,
-								"editable": false,
-								"aliasName": "OBJECTID",
-								"modelName": "OBJECTID"
-							},
-							{
-								"name": "Shape",
-								"type": "esriFieldTypeGeometry",
-								"isNullable": true,
-								"length": 0,
-								"precision": 0,
-								"scale": 0,
-								"required": true,
-								"geometryDef": {
-									"avgNumPoints": 0,
-									"geometryType": "esriGeometryPolygon",
-									"hasM": false,
-									"hasZ": false,
-									"spatialReference": {
-										"wkid": null
-									},
-									"gridSize0": 0
-								},
-								"aliasName": "Shape",
-								"modelName": "Shape"
 							},
 							{
 								"name": "LABELID",
 								"type": "esriFieldTypeString",
-								"isNullable": true,
+								"isNullable": false,
 								"length": 10,
 								"precision": 0,
 								"scale": 0,
@@ -8509,34 +8818,23 @@
 							},
 							{
 								"name": "SOURCEID",
-								"type": "esriFieldTypeString",
+								"type": "esriFieldTypeSmallInteger",
 								"isNullable": true,
-								"length": 15,
+								"length": 0,
 								"precision": 0,
 								"scale": 0,
 								"aliasName": "SourceID",
-								"modelName": "SRCREFID",
-								"domain": {
-									"domainName": "SourceRef_PID",
-									"fieldType": "esriFieldTypeString",
-									"mergePolicy": "esriMPTDefaultValue",
-									"splitPolicy": "esriSPTDuplicate",
-									"description": "Project specific values for Source and Reference",
-									"codedValues": [
-										{
-											"name": "working project",
-											"code": "1"
-										},
-										{
-											"name": "historical source",
-											"code": "2"
-										},
-										{
-											"name": "undefined source",
-											"code": "3"
-										}
-									]
-								}
+								"modelName": "SRCREFID"
+							},
+							{
+								"name": "GEOEVENT_ID",
+								"type": "esriFieldTypeInteger",
+								"isNullable": true,
+								"length": 4,
+								"precision": 0,
+								"scale": 0,
+								"aliasName": "Event ID",
+								"modelName": "GEOEVENT_ID"
 							},
 							{
 								"name": "REMARKS",
@@ -8607,240 +8905,42 @@
 								"modelName": "EDITDATE"
 							},
 							{
-								"name": "GSC_SYMBOL",
+								"name": "IS_OVERPRINT",
 								"type": "esriFieldTypeString",
 								"isNullable": true,
-								"length": 15,
+								"length": 5,
 								"precision": 0,
 								"scale": 0,
-								"aliasName": "GSC Symbol"
-							},
-							{
-								"name": "Shape_Length",
-								"type": "esriFieldTypeDouble",
-								"isNullable": true,
-								"length": 8,
-								"precision": 0,
-								"scale": 0,
-								"required": true,
-								"editable": false
-							},
-							{
-								"name": "Shape_Area",
-								"type": "esriFieldTypeDouble",
-								"isNullable": true,
-								"length": 8,
-								"precision": 0,
-								"scale": 0,
-								"required": true,
-								"editable": false
-							},
-							{
-								"name": "GEOEVENT_ID",
-								"type": "esriFieldTypeInteger",
-								"isNullable": true,
-								"length": 4,
-								"precision": 0,
-								"scale": 0
-							}
-						]
-					},
-					"indexes": {
-						"indexArray": [
-							{
-								"name": "FDO_OBJECTID",
-								"isUnique": true,
-								"isAscending": true,
-								"fields": {
-									"fieldArray": [
+								"aliasName": "IS_OVERPRINT",
+								"domain": {
+									"domainName": "OverprintLevel_DID",
+									"fieldType": "esriFieldTypeString",
+									"mergePolicy": "esriMPTDefaultValue",
+									"splitPolicy": "esriSPTDuplicate",
+									"description": "Overprint Levels",
+									"codedValues": [
 										{
-											"name": "OBJECTID",
-											"type": "esriFieldTypeOID",
-											"isNullable": false,
-											"length": 4,
-											"precision": 0,
-											"scale": 0,
-											"required": true,
-											"editable": false,
-											"aliasName": "OBJECTID",
-											"modelName": "OBJECTID"
+											"name": "Level 1",
+											"code": "OP1"
+										},
+										{
+											"name": "Level 2",
+											"code": "OP2"
+										},
+										{
+											"name": "Level 3",
+											"code": "OP3"
+										},
+										{
+											"name": "Level 4",
+											"code": "OP4"
+										},
+										{
+											"name": "Level 5",
+											"code": "OP5"
 										}
 									]
 								}
-							},
-							{
-								"name": "FDO_Shape",
-								"isUnique": false,
-								"isAscending": true,
-								"fields": {
-									"fieldArray": [
-										{
-											"name": "Shape",
-											"type": "esriFieldTypeGeometry",
-											"isNullable": true,
-											"length": 0,
-											"precision": 0,
-											"scale": 0,
-											"required": true,
-											"geometryDef": {
-												"avgNumPoints": 0,
-												"geometryType": "esriGeometryPolygon",
-												"hasM": false,
-												"hasZ": false,
-												"spatialReference": {
-													"wkid": null
-												},
-												"gridSize0": 0
-											},
-											"aliasName": "Shape",
-											"modelName": "Shape"
-										}
-									]
-								}
-							},
-							{
-								"name": "G75LABELID",
-								"isUnique": false,
-								"isAscending": true,
-								"fields": {
-									"fieldArray": [
-										{
-											"name": "LABELID",
-											"type": "esriFieldTypeString",
-											"isNullable": true,
-											"length": 10,
-											"precision": 0,
-											"scale": 0,
-											"aliasName": "Label",
-											"modelName": "LABELID",
-											"domain": {
-												"domainName": "MapUnit_PID",
-												"fieldType": "esriFieldTypeString",
-												"mergePolicy": "esriMPTDefaultValue",
-												"splitPolicy": "esriSPTDuplicate",
-												"description": "Project specific values for MapUnit",
-												"codedValues": []
-											}
-										}
-									]
-								}
-							},
-							{
-								"name": "G75SOURCEID",
-								"isUnique": false,
-								"isAscending": true,
-								"fields": {
-									"fieldArray": [
-										{
-											"name": "SOURCEID",
-											"type": "esriFieldTypeString",
-											"isNullable": true,
-											"length": 15,
-											"precision": 0,
-											"scale": 0,
-											"aliasName": "SourceID",
-											"modelName": "SRCREFID",
-											"domain": {
-												"domainName": "SourceRef_PID",
-												"fieldType": "esriFieldTypeString",
-												"mergePolicy": "esriMPTDefaultValue",
-												"splitPolicy": "esriSPTDuplicate",
-												"description": "Project specific values for Source and Reference",
-												"codedValues": [
-													{
-														"name": "working project",
-														"code": "1"
-													},
-													{
-														"name": "historical source",
-														"code": "2"
-													},
-													{
-														"name": "undefined source",
-														"code": "3"
-													}
-												]
-											}
-										}
-									]
-								}
-							}
-						]
-					},
-					"clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
-					"extClsId": "",
-					"relationshipClassNames": {
-						"names": []
-					},
-					"aliasName": "Map Units",
-					"modelName": "",
-					"hasGlobalID": false,
-					"globalIdFieldName": "",
-					"rasterFieldName": "",
-					"extensionProperties": {
-						"type": "PropertySet",
-						"propertySetItems": []
-					},
-					"controllerMemberships": [],
-					"editorTrackingEnabled": false,
-					"creatorFieldName": "",
-					"createdAtFieldName": "",
-					"lastEditorFieldName": "",
-					"editedAtFieldName": "",
-					"isTimeInUTC": true,
-					"catalogID": "{31167FF8-A311-4421-93D6-7E63F0E90B01}",
-					"fieldFilteringEnabled": false,
-					"attributeRules": [],
-					"featureType": "esriFTSimple",
-					"shapeType": "esriGeometryPolygon",
-					"shapeFieldName": "Shape",
-					"hasM": false,
-					"hasZ": false,
-					"hasSpatialIndex": true,
-					"areaFieldName": "Shape_Area",
-					"lengthFieldName": "Shape_Length",
-					"extent": {
-						"xmin": "NaN",
-						"ymin": "NaN",
-						"xmax": "NaN",
-						"ymax": "NaN",
-						"spatialReference": {
-							"wkid": null
-						}
-					},
-					"spatialReference": {
-						"wkid": null
-					},
-					"splitModel": "esriSMUpdateInsert"
-				},
-				{
-					"catalogPath": "\\GEO\\LABELS",
-					"name": "LABELS",
-					"childrenExpanded": false,
-					"datasetType": "esriDTFeatureClass",
-					"dsId": 74,
-					"versioned": false,
-					"canVersion": false,
-					"configurationKeyword": "",
-					"requiredGeodatabaseClientVersion": "10.0",
-					"changeTracked": false,
-					"replicaTracked": false,
-					"hasOID": true,
-					"hasOID64": false,
-					"oidFieldName": "OBJECTID",
-					"fields": {
-						"fieldArray": [
-							{
-								"name": "OBJECTID",
-								"type": "esriFieldTypeOID",
-								"isNullable": false,
-								"length": 4,
-								"precision": 0,
-								"scale": 0,
-								"required": true,
-								"editable": false,
-								"aliasName": "OBJECTID",
-								"modelName": "OBJECTID"
 							},
 							{
 								"name": "Shape",
@@ -8862,170 +8962,6 @@
 								},
 								"aliasName": "Shape",
 								"modelName": "Shape"
-							},
-							{
-								"name": "LABELID",
-								"type": "esriFieldTypeString",
-								"isNullable": false,
-								"length": 10,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Label",
-								"modelName": "LABELID",
-								"domain": {
-									"domainName": "MapUnit_PID",
-									"fieldType": "esriFieldTypeString",
-									"mergePolicy": "esriMPTDefaultValue",
-									"splitPolicy": "esriSPTDuplicate",
-									"description": "Project specific values for MapUnit",
-									"codedValues": []
-								}
-							},
-							{
-								"name": "SOURCEID",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 15,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "SourceID",
-								"modelName": "SRCREFID",
-								"domain": {
-									"domainName": "SourceRef_PID",
-									"fieldType": "esriFieldTypeString",
-									"mergePolicy": "esriMPTDefaultValue",
-									"splitPolicy": "esriSPTDuplicate",
-									"description": "Project specific values for Source and Reference",
-									"codedValues": [
-										{
-											"name": "working project",
-											"code": "1"
-										},
-										{
-											"name": "historical source",
-											"code": "2"
-										},
-										{
-											"name": "undefined source",
-											"code": "3"
-										}
-									]
-								}
-							},
-							{
-								"name": "GEOEVENT_ID",
-								"type": "esriFieldTypeInteger",
-								"isNullable": true,
-								"length": 4,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Event ID",
-								"modelName": "GEOEVENT_ID"
-							},
-							{
-								"name": "REMARKS",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 500,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "Remarks",
-								"modelName": "REMARKS"
-							},
-							{
-								"name": "CREATORID",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 25,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "CreatorID",
-								"modelName": "CREATORID",
-								"domain": {
-									"domainName": "Participant_PID",
-									"fieldType": "esriFieldTypeString",
-									"mergePolicy": "esriMPTDefaultValue",
-									"splitPolicy": "esriSPTDuplicate",
-									"description": "Project specific values for Participant",
-									"codedValues": []
-								}
-							},
-							{
-								"name": "CREATEDATE",
-								"type": "esriFieldTypeDate",
-								"isNullable": true,
-								"length": 8,
-								"precision": 0,
-								"scale": 0,
-								"editable": false,
-								"aliasName": "Create Date",
-								"modelName": "CREATEDATE"
-							},
-							{
-								"name": "EDITORID",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 25,
-								"precision": 0,
-								"scale": 0,
-								"aliasName": "EditorID",
-								"modelName": "EDITORID",
-								"domain": {
-									"domainName": "Participant_PID",
-									"fieldType": "esriFieldTypeString",
-									"mergePolicy": "esriMPTDefaultValue",
-									"splitPolicy": "esriSPTDuplicate",
-									"description": "Project specific values for Participant",
-									"codedValues": []
-								}
-							},
-							{
-								"name": "EDITDATE",
-								"type": "esriFieldTypeDate",
-								"isNullable": true,
-								"length": 8,
-								"precision": 0,
-								"scale": 0,
-								"editable": false,
-								"aliasName": "Edit Date",
-								"modelName": "EDITDATE"
-							},
-							{
-								"name": "IS_OVERPRINT",
-								"type": "esriFieldTypeString",
-								"isNullable": true,
-								"length": 5,
-								"precision": 0,
-								"scale": 0,
-								"domain": {
-									"domainName": "OverprintLevel_DID",
-									"fieldType": "esriFieldTypeString",
-									"mergePolicy": "esriMPTDefaultValue",
-									"splitPolicy": "esriSPTDuplicate",
-									"description": "Overprint Levels",
-									"codedValues": [
-										{
-											"name": "Level 1",
-											"code": "OP1"
-										},
-										{
-											"name": "Level 2",
-											"code": "OP2"
-										},
-										{
-											"name": "Level 3",
-											"code": "OP3"
-										},
-										{
-											"name": "Level 4",
-											"code": "OP4"
-										},
-										{
-											"name": "Level 5",
-											"code": "OP5"
-										}
-									]
-								}
 							}
 						]
 					},
@@ -9083,7 +9019,26 @@
 								}
 							},
 							{
-								"name": "G74LABELID",
+								"name": "G76GEOEVENT_ID",
+								"isUnique": false,
+								"isAscending": true,
+								"fields": {
+									"fieldArray": [
+										{
+											"name": "GEOEVENT_ID",
+											"type": "esriFieldTypeInteger",
+											"isNullable": true,
+											"length": 4,
+											"precision": 0,
+											"scale": 0,
+											"aliasName": "Event ID",
+											"modelName": "GEOEVENT_ID"
+										}
+									]
+								}
+							},
+							{
+								"name": "G76LABELID",
 								"isUnique": false,
 								"isAscending": true,
 								"fields": {
@@ -9110,60 +9065,20 @@
 								}
 							},
 							{
-								"name": "G74SOURCEID",
+								"name": "GDB_76_SOURCEID",
 								"isUnique": false,
 								"isAscending": true,
 								"fields": {
 									"fieldArray": [
 										{
 											"name": "SOURCEID",
-											"type": "esriFieldTypeString",
+											"type": "esriFieldTypeSmallInteger",
 											"isNullable": true,
-											"length": 15,
+											"length": 0,
 											"precision": 0,
 											"scale": 0,
 											"aliasName": "SourceID",
-											"modelName": "SRCREFID",
-											"domain": {
-												"domainName": "SourceRef_PID",
-												"fieldType": "esriFieldTypeString",
-												"mergePolicy": "esriMPTDefaultValue",
-												"splitPolicy": "esriSPTDuplicate",
-												"description": "Project specific values for Source and Reference",
-												"codedValues": [
-													{
-														"name": "working project",
-														"code": "1"
-													},
-													{
-														"name": "historical source",
-														"code": "2"
-													},
-													{
-														"name": "undefined source",
-														"code": "3"
-													}
-												]
-											}
-										}
-									]
-								}
-							},
-							{
-								"name": "G74GEOEVENT_ID",
-								"isUnique": false,
-								"isAscending": true,
-								"fields": {
-									"fieldArray": [
-										{
-											"name": "GEOEVENT_ID",
-											"type": "esriFieldTypeInteger",
-											"isNullable": true,
-											"length": 4,
-											"precision": 0,
-											"scale": 0,
-											"aliasName": "Event ID",
-											"modelName": "GEOEVENT_ID"
+											"modelName": "SRCREFID"
 										}
 									]
 								}
@@ -9191,7 +9106,7 @@
 					"lastEditorFieldName": "",
 					"editedAtFieldName": "",
 					"isTimeInUTC": true,
-					"catalogID": "{376001AE-CE59-4025-85FA-A5BD360C1D75}",
+					"catalogID": "{D2FDC0B1-1D2B-4133-B135-69AC9BCE6206}",
 					"fieldFilteringEnabled": false,
 					"attributeRules": [],
 					"featureType": "esriFTSimple",
@@ -9215,87 +9130,6 @@
 						"wkid": null
 					},
 					"splitModel": "esriSMUpdateInsert"
-				},
-				{
-					"catalogPath": "\\Rel_Label_Geopolys",
-					"name": "Rel_Label_Geopolys",
-					"childrenExpanded": false,
-					"datasetType": "esriDTRelationshipClass",
-					"dsId": 80,
-					"versioned": false,
-					"canVersion": false,
-					"configurationKeyword": "",
-					"requiredGeodatabaseClientVersion": "10.0",
-					"changeTracked": false,
-					"replicaTracked": false,
-					"hasOID": false,
-					"hasOID64": false,
-					"oidFieldName": "",
-					"fields": {
-						"fieldArray": []
-					},
-					"indexes": {
-						"indexArray": []
-					},
-					"clsId": "",
-					"extClsId": "",
-					"relationshipClassNames": {
-						"names": []
-					},
-					"aliasName": "",
-					"modelName": "",
-					"hasGlobalID": false,
-					"globalIdFieldName": "",
-					"rasterFieldName": "",
-					"extensionProperties": {
-						"type": "PropertySet",
-						"propertySetItems": []
-					},
-					"controllerMemberships": [],
-					"editorTrackingEnabled": false,
-					"creatorFieldName": "",
-					"createdAtFieldName": "",
-					"lastEditorFieldName": "",
-					"editedAtFieldName": "",
-					"isTimeInUTC": true,
-					"catalogID": "{ADADA3CA-45A6-4B6B-82CC-3182E7C3F673}",
-					"fieldFilteringEnabled": false,
-					"attributeRules": [],
-					"cardinality": "esriRelCardinalityOneToMany",
-					"notification": "esriRelNotificationNone",
-					"isAttributed": false,
-					"isComposite": false,
-					"originClassNames": [
-						{
-							"name": "LABELS"
-						}
-					],
-					"destinationClassNames": [
-						{
-							"name": "GEO_POLYS"
-						}
-					],
-					"keyType": "esriRelKeyTypeSingle",
-					"classKey": "esriRelClassKeyUndefined",
-					"forwardPathLabel": "LABELID",
-					"backwardPathLabel": "LABELID",
-					"isReflexive": false,
-					"originClassKeys": [
-						{
-							"datasetType": "RelationshipClassKey",
-							"objectKeyName": "LABELID",
-							"classKeyName": "",
-							"keyRole": "esriRelKeyRoleOriginPrimary"
-						},
-						{
-							"datasetType": "RelationshipClassKey",
-							"objectKeyName": "LABELID",
-							"classKeyName": "",
-							"keyRole": "esriRelKeyRoleOriginForeign"
-						}
-					],
-					"relationshipRules": [],
-					"isAttachmentRelationship": false
 				}
 			]
 		},
@@ -9328,28 +9162,6 @@
 						"domainFixed": true,
 						"aliasName": "OBJECTID",
 						"modelName": "OBJECTID"
-					},
-					{
-						"name": "SHAPE",
-						"type": "esriFieldTypeGeometry",
-						"isNullable": true,
-						"length": 0,
-						"precision": 0,
-						"scale": 0,
-						"required": true,
-						"domainFixed": true,
-						"geometryDef": {
-							"avgNumPoints": 0,
-							"geometryType": "esriGeometryPoint",
-							"hasM": false,
-							"hasZ": true,
-							"spatialReference": {
-								"wkid": null
-							},
-							"gridSize0": 0
-						},
-						"aliasName": "SHAPE",
-						"modelName": "SHAPE"
 					},
 					{
 						"name": "LEGENDITEMID",
@@ -9632,34 +9444,13 @@
 					},
 					{
 						"name": "SOURCEID",
-						"type": "esriFieldTypeString",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": true,
-						"length": 15,
+						"length": 0,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Source ID",
-						"modelName": "SOURCEID",
-						"domain": {
-							"domainName": "SourceRef_PID",
-							"fieldType": "esriFieldTypeString",
-							"mergePolicy": "esriMPTDefaultValue",
-							"splitPolicy": "esriSPTDuplicate",
-							"description": "Project specific values for Source and Reference",
-							"codedValues": [
-								{
-									"name": "working project",
-									"code": "1"
-								},
-								{
-									"name": "historical source",
-									"code": "2"
-								},
-								{
-									"name": "undefined source",
-									"code": "3"
-								}
-							]
-						}
+						"modelName": "SOURCEID"
 					},
 					{
 						"name": "DISPLAYPUB",
@@ -9688,6 +9479,28 @@
 								}
 							]
 						}
+					},
+					{
+						"name": "SHAPE",
+						"type": "esriFieldTypeGeometry",
+						"isNullable": true,
+						"length": 0,
+						"precision": 0,
+						"scale": 0,
+						"required": true,
+						"domainFixed": true,
+						"geometryDef": {
+							"avgNumPoints": 0,
+							"geometryType": "esriGeometryPoint",
+							"hasM": false,
+							"hasZ": true,
+							"spatialReference": {
+								"wkid": null
+							},
+							"gridSize0": 0
+						},
+						"aliasName": "SHAPE",
+						"modelName": "SHAPE"
 					}
 				]
 			},
@@ -9747,46 +9560,6 @@
 						}
 					},
 					{
-						"name": "G78SOURCEID",
-						"isUnique": false,
-						"isAscending": true,
-						"fields": {
-							"fieldArray": [
-								{
-									"name": "SOURCEID",
-									"type": "esriFieldTypeString",
-									"isNullable": true,
-									"length": 15,
-									"precision": 0,
-									"scale": 0,
-									"aliasName": "Source ID",
-									"modelName": "SOURCEID",
-									"domain": {
-										"domainName": "SourceRef_PID",
-										"fieldType": "esriFieldTypeString",
-										"mergePolicy": "esriMPTDefaultValue",
-										"splitPolicy": "esriSPTDuplicate",
-										"description": "Project specific values for Source and Reference",
-										"codedValues": [
-											{
-												"name": "working project",
-												"code": "1"
-											},
-											{
-												"name": "historical source",
-												"code": "2"
-											},
-											{
-												"name": "undefined source",
-												"code": "3"
-											}
-										]
-									}
-								}
-							]
-						}
-					},
-					{
 						"name": "G78POINTID",
 						"isUnique": false,
 						"isAscending": true,
@@ -9801,6 +9574,44 @@
 									"scale": 0,
 									"aliasName": "Point Identification",
 									"modelName": "GEOPOINTSUBSET"
+								}
+							]
+						}
+					},
+					{
+						"name": "GDB_78_LEGENDITEMID",
+						"isUnique": false,
+						"isAscending": true,
+						"fields": {
+							"fieldArray": [
+								{
+									"name": "LEGENDITEMID",
+									"type": "esriFieldTypeString",
+									"isNullable": true,
+									"length": 36,
+									"precision": 0,
+									"scale": 0,
+									"aliasName": "Legend Item ID",
+									"modelName": "LEGENDITEMID"
+								}
+							]
+						}
+					},
+					{
+						"name": "GDB_78_SOURCEID",
+						"isUnique": false,
+						"isAscending": true,
+						"fields": {
+							"fieldArray": [
+								{
+									"name": "SOURCEID",
+									"type": "esriFieldTypeSmallInteger",
+									"isNullable": true,
+									"length": 0,
+									"precision": 0,
+									"scale": 0,
+									"aliasName": "Source ID",
+									"modelName": "SOURCEID"
 								}
 							]
 						}
@@ -9828,7 +9639,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{6D214C62-7748-41CF-9F6D-F04DDD9545F9}",
+			"catalogID": "{1B9DB9E0-A2EB-4860-99E0-E5ED983815C9}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"featureType": "esriFTSimple",
@@ -9884,76 +9695,14 @@
 						"modelName": "OBJECTID"
 					},
 					{
-						"name": "SHAPE",
-						"type": "esriFieldTypeGeometry",
+						"name": "STUDY_AREA_ID",
+						"type": "esriFieldTypeSmallInteger",
 						"isNullable": true,
-						"length": 0,
-						"precision": 0,
-						"scale": 0,
-						"required": true,
-						"domainFixed": true,
-						"geometryDef": {
-							"avgNumPoints": 0,
-							"geometryType": "esriGeometryPolygon",
-							"hasM": false,
-							"hasZ": true,
-							"spatialReference": {
-								"wkid": null
-							},
-							"gridSize0": 0
-						},
-						"aliasName": "SHAPE",
-						"modelName": "SHAPE"
-					},
-					{
-						"name": "TABLE_RELATEDID",
-						"type": "esriFieldTypeString",
-						"isNullable": true,
-						"length": 25,
+						"length": 2,
 						"precision": 0,
 						"scale": 0,
 						"aliasName": "Table RelatedID",
 						"modelName": "TABLE_RELATEDID"
-					},
-					{
-						"name": "EAST_EXTENT_COORD",
-						"type": "esriFieldTypeDouble",
-						"isNullable": true,
-						"length": 8,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "East extent coordinate",
-						"modelName": "EAST_EXTENT_COORD"
-					},
-					{
-						"name": "WEST_EXTENT_COORD",
-						"type": "esriFieldTypeDouble",
-						"isNullable": true,
-						"length": 8,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "West extent coordinate",
-						"modelName": "WEST_EXTENT_COORD"
-					},
-					{
-						"name": "NORTH_EXTENT_COORD",
-						"type": "esriFieldTypeDouble",
-						"isNullable": true,
-						"length": 8,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "North extent coordinate",
-						"modelName": "NORTH_EXTENT_COORD"
-					},
-					{
-						"name": "SOUTH_EXTENT_COORD",
-						"type": "esriFieldTypeDouble",
-						"isNullable": true,
-						"length": 8,
-						"precision": 0,
-						"scale": 0,
-						"aliasName": "South extent coordinate",
-						"modelName": "SOUTH_EXTENT_COORD"
 					},
 					{
 						"name": "ABBREVIATION",
@@ -9974,6 +9723,28 @@
 						"scale": 0,
 						"aliasName": "Remarks",
 						"modelName": "REMARKS"
+					},
+					{
+						"name": "SHAPE",
+						"type": "esriFieldTypeGeometry",
+						"isNullable": true,
+						"length": 0,
+						"precision": 0,
+						"scale": 0,
+						"required": true,
+						"domainFixed": true,
+						"geometryDef": {
+							"avgNumPoints": 0,
+							"geometryType": "esriGeometryPolygon",
+							"hasM": false,
+							"hasZ": true,
+							"spatialReference": {
+								"wkid": null
+							},
+							"gridSize0": 0
+						},
+						"aliasName": "SHAPE",
+						"modelName": "SHAPE"
 					},
 					{
 						"name": "SHAPE_Length",
@@ -10053,16 +9824,16 @@
 						}
 					},
 					{
-						"name": "G79TABLE_RELATED",
+						"name": "GDB_79_STUDY_AREA_ID",
 						"isUnique": false,
 						"isAscending": true,
 						"fields": {
 							"fieldArray": [
 								{
-									"name": "TABLE_RELATEDID",
-									"type": "esriFieldTypeString",
+									"name": "STUDY_AREA_ID",
+									"type": "esriFieldTypeSmallInteger",
 									"isNullable": true,
-									"length": 25,
+									"length": 2,
 									"precision": 0,
 									"scale": 0,
 									"aliasName": "Table RelatedID",
@@ -10094,7 +9865,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{93897312-4A58-496F-85A8-91761CBFD0A2}",
+			"catalogID": "{BDA418A5-AC46-4C04-8278-F3502497E2F1}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"featureType": "esriFTSimple",
@@ -10120,8 +9891,8 @@
 			"splitModel": "esriSMUpdateInsert"
 		},
 		{
-			"catalogPath": "\\Rel_GeoEvent_GeoPoints",
-			"name": "Rel_GeoEvent_GeoPoints",
+			"catalogPath": "\\M_ACTIVITY_P_PARTICIPANT",
+			"name": "M_ACTIVITY_P_PARTICIPANT",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 81,
@@ -10161,7 +9932,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{6D43D3C4-C0FD-43DD-A494-F6FCF5EAD66B}",
+			"catalogID": "{A96600CC-AD98-41FE-BB6C-0DF36BD3D224}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -10170,29 +9941,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_GEO_EVENT"
+					"name": "M_ACTIVITY"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "LABELS"
+					"name": "P_PARTICIPANT"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "GEOEVENT_ID",
-			"backwardPathLabel": "GEOEVENT_ID",
+			"forwardPathLabel": "P_PARTICIPANT",
+			"backwardPathLabel": "M_ACTIVITY",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "GEOEVENT_ID",
+					"objectKeyName": "M_ACTIVITYID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "GEOEVENT_ID",
+					"objectKeyName": "M_ACTIVITYID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -10201,8 +9972,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_StudyArea_SAIndex",
-			"name": "Rel_StudyArea_SAIndex",
+			"catalogPath": "\\M_ACTIVITY_M_SUB_ACTIVITY",
+			"name": "M_ACTIVITY_M_SUB_ACTIVITY",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 82,
@@ -10242,88 +10013,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{D1FEDC70-A468-4505-A60F-E936C4CE963F}",
-			"fieldFilteringEnabled": false,
-			"attributeRules": [],
-			"cardinality": "esriRelCardinalityOneToOne",
-			"notification": "esriRelNotificationNone",
-			"isAttributed": false,
-			"isComposite": false,
-			"originClassNames": [
-				{
-					"name": "P_STUDY_AREA"
-				}
-			],
-			"destinationClassNames": [
-				{
-					"name": "P_STUDY_AREA_INDEX"
-				}
-			],
-			"keyType": "esriRelKeyTypeSingle",
-			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "TABLE_RELATEDID",
-			"backwardPathLabel": "TABLE_RELATEDID",
-			"isReflexive": false,
-			"originClassKeys": [
-				{
-					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "TABLE_RELATEDID",
-					"classKeyName": "",
-					"keyRole": "esriRelKeyRoleOriginPrimary"
-				},
-				{
-					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "TABLE_RELATEDID",
-					"classKeyName": "",
-					"keyRole": "esriRelKeyRoleOriginForeign"
-				}
-			],
-			"relationshipRules": [],
-			"isAttachmentRelationship": false
-		},
-		{
-			"catalogPath": "\\Rel_Source_Labels",
-			"name": "Rel_Source_Labels",
-			"childrenExpanded": false,
-			"datasetType": "esriDTRelationshipClass",
-			"dsId": 83,
-			"versioned": false,
-			"canVersion": false,
-			"configurationKeyword": "",
-			"requiredGeodatabaseClientVersion": "10.0",
-			"changeTracked": false,
-			"replicaTracked": false,
-			"hasOID": false,
-			"hasOID64": false,
-			"oidFieldName": "",
-			"fields": {
-				"fieldArray": []
-			},
-			"indexes": {
-				"indexArray": []
-			},
-			"clsId": "",
-			"extClsId": "",
-			"relationshipClassNames": {
-				"names": []
-			},
-			"aliasName": "",
-			"modelName": "",
-			"hasGlobalID": false,
-			"globalIdFieldName": "",
-			"rasterFieldName": "",
-			"extensionProperties": {
-				"type": "PropertySet",
-				"propertySetItems": []
-			},
-			"controllerMemberships": [],
-			"editorTrackingEnabled": false,
-			"creatorFieldName": "",
-			"createdAtFieldName": "",
-			"lastEditorFieldName": "",
-			"editedAtFieldName": "",
-			"isTimeInUTC": true,
-			"catalogID": "{7FC2F2E3-68B2-4F48-87CD-64D03D0E33D8}",
+			"catalogID": "{A733B243-A8EA-4D2E-A88F-777E4F9A68B1}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -10332,29 +10022,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_SOURCE"
+					"name": "M_ACTIVITY"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "LABELS"
+					"name": "M_SUB_ACTIVITY"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "SOURCEID",
-			"backwardPathLabel": "SOURCEID",
+			"forwardPathLabel": "M_SUB_ACTIVITY",
+			"backwardPathLabel": "M_ACTIVITY",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "SOURCEID",
+					"objectKeyName": "M_ACTIVITYID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "SOURCEID",
+					"objectKeyName": "M_ACTIVITYID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -10363,8 +10053,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Legend_Geopoints",
-			"name": "Rel_Legend_Geopoints",
+			"catalogPath": "\\P_GEO_EVENT_GEO_LINES",
+			"name": "P_GEO_EVENT_GEO_LINES",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 84,
@@ -10404,7 +10094,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{D27838E7-E3BD-4170-A0F4-5FE16BEED95B}",
+			"catalogID": "{ABDF4446-BA0A-4C59-97EB-E4C972D1EA13}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -10413,29 +10103,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_LEGEND"
+					"name": "P_GEO_EVENT"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "GEO_POINTS"
+					"name": "GEO_LINES"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "LEGENDITEMID",
-			"backwardPathLabel": "GEOPOINTID",
+			"forwardPathLabel": "GEO_LINES",
+			"backwardPathLabel": "P_GEO_EVENT",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "LEGENDITEMID",
+					"objectKeyName": "GEOEVENT_ID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "GEOPOINTID",
+					"objectKeyName": "GEOEVENT_ID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -10444,8 +10134,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_SubActivity_Participant",
-			"name": "Rel_SubActivity_Participant",
+			"catalogPath": "\\P_GEO_EVENT_LABELS",
+			"name": "P_GEO_EVENT_LABELS",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 85,
@@ -10485,7 +10175,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{D6352CD4-8896-4B23-9DF8-B197094ED407}",
+			"catalogID": "{7A0B49AF-2EFD-4DE0-AE0B-EAAB7E41BABF}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -10494,29 +10184,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "M_SUB_ACTIVITY"
+					"name": "P_GEO_EVENT"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "P_PARTICIPANT"
+					"name": "LABELS"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "S_ACTIVITYID",
-			"backwardPathLabel": "PARTICIPANTID",
+			"forwardPathLabel": "LABELS",
+			"backwardPathLabel": "P_GEO_EVENT",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "S_ACTIVITYID",
+					"objectKeyName": "GEOEVENT_ID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "S_ACTIVITYID",
+					"objectKeyName": "GEOEVENT_ID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -10525,8 +10215,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Source_Geolines",
-			"name": "Rel_Source_Geolines",
+			"catalogPath": "\\P_LEGEND_CARTOGRAPHIC_POINTS",
+			"name": "P_LEGEND_CARTOGRAPHIC_POINTS",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 86,
@@ -10566,7 +10256,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{D2E1A845-161D-48F8-960A-46CBB53FD97B}",
+			"catalogID": "{520A854A-6BA5-46B5-BFA7-756820B5ECC7}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -10575,29 +10265,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_SOURCE"
+					"name": "P_LEGEND"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "GEO_LINES"
+					"name": "CARTOGRAPHIC_POINTS"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "SOURCEID",
-			"backwardPathLabel": "SOURCEID",
+			"forwardPathLabel": "CARTOGRAPHIC_POINTS",
+			"backwardPathLabel": "P_LEGEND",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "SOURCEID",
+					"objectKeyName": "LEGENDITEMID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "SOURCEID",
+					"objectKeyName": "LEGENDITEMID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -10606,8 +10296,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Activity_Participant",
-			"name": "Rel_Activity_Participant",
+			"catalogPath": "\\P_LEGEND_GEO_LINES",
+			"name": "P_LEGEND_GEO_LINES",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 87,
@@ -10647,7 +10337,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{3CDBDF0F-2004-48E7-837A-D3B6122189C8}",
+			"catalogID": "{7C4110E2-5290-42AE-96B8-D4B5A4A50D53}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -10656,29 +10346,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "M_ACTIVITY"
+					"name": "P_LEGEND"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "P_PARTICIPANT"
+					"name": "GEO_LINES"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "M_ACTIVITYID",
-			"backwardPathLabel": "PARTICIPANTID",
+			"forwardPathLabel": "GEO_LINES",
+			"backwardPathLabel": "P_LEGEND",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "M_ACTIVITYID",
+					"objectKeyName": "LEGENDITEMID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "M_ACTIVITYID",
+					"objectKeyName": "GEOLINEID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -10687,8 +10377,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Source_Index",
-			"name": "Rel_Source_Index",
+			"catalogPath": "\\P_LEGEND_GEO_POINTS",
+			"name": "P_LEGEND_GEO_POINTS",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 88,
@@ -10728,38 +10418,38 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{94729E16-9D7E-40EE-83CC-00A3DC3372A2}",
+			"catalogID": "{0B2DD9B3-1D78-4815-AFD8-01896DEFE240}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
-			"cardinality": "esriRelCardinalityOneToOne",
+			"cardinality": "esriRelCardinalityOneToMany",
 			"notification": "esriRelNotificationNone",
 			"isAttributed": false,
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_SOURCE"
+					"name": "P_LEGEND"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "P_STUDY_AREA_INDEX"
+					"name": "GEO_POINTS"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "SOURCEID",
-			"backwardPathLabel": "TABLE_RELATEDID",
+			"forwardPathLabel": "GEO_POINTS",
+			"backwardPathLabel": "P_LEGEND",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "SOURCEID",
+					"objectKeyName": "LEGENDITEMID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "TABLE_RELATEDID",
+					"objectKeyName": "GEOPOINTID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -10768,8 +10458,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Person_Participant",
-			"name": "Rel_Person_Participant",
+			"catalogPath": "\\P_LEGEND_GEO_POLYS",
+			"name": "P_LEGEND_GEO_POLYS",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 89,
@@ -10809,7 +10499,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{4D87FA74-2209-4376-A5A7-6C592682F394}",
+			"catalogID": "{F2824891-8A69-4C2D-8955-26166F4433F6}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -10818,29 +10508,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_PERSON"
+					"name": "P_LEGEND"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "P_PARTICIPANT"
+					"name": "GEO_POLYS"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "PERSONID",
-			"backwardPathLabel": "PERSONID",
+			"forwardPathLabel": "GEO_POLYS",
+			"backwardPathLabel": "P_LEGEND",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "PERSONID",
+					"objectKeyName": "LEGENDITEMID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "PARTICIPANTID",
+					"objectKeyName": "LABELID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -10849,8 +10539,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Source_Geopoints",
-			"name": "Rel_Source_Geopoints",
+			"catalogPath": "\\P_ORGANIZATION_P_PERSON",
+			"name": "P_ORGANIZATION_P_PERSON",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 90,
@@ -10890,7 +10580,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{7031F607-1185-4092-946E-5925BEDF8417}",
+			"catalogID": "{D7531A4E-A478-4B09-8887-D2588C4AC6F6}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -10899,29 +10589,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_SOURCE"
+					"name": "P_ORGANIZATION"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "GEO_POINTS"
+					"name": "P_PERSON"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "SOURCEID",
-			"backwardPathLabel": "SOURCEID",
+			"forwardPathLabel": "P_PERSON",
+			"backwardPathLabel": "P_ORGANIZATION",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "SOURCEID",
+					"objectKeyName": "ORGID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "SOURCEID",
+					"objectKeyName": "ORGID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -10930,8 +10620,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Organisation_has_Person",
-			"name": "Rel_Organisation_has_Person",
+			"catalogPath": "\\P_PERSON_P_PARTICIPANT",
+			"name": "P_PERSON_P_PARTICIPANT",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 91,
@@ -10971,7 +10661,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{89C0D479-F0A9-446F-83A7-105E96FDCDBA}",
+			"catalogID": "{A99B905B-E7F7-4891-B570-F1D5652785A9}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -10980,29 +10670,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_ORGANIZATION"
+					"name": "P_PERSON"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "P_PERSON"
+					"name": "P_PARTICIPANT"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "ORGID",
-			"backwardPathLabel": "ORGID",
+			"forwardPathLabel": "P_PARTICIPANT",
+			"backwardPathLabel": "P_PERSON",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "ORGID",
+					"objectKeyName": "PERSONID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "ORGID",
+					"objectKeyName": "PERSONID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -11011,8 +10701,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_LegendGenerator_GeoPolys",
-			"name": "Rel_LegendGenerator_GeoPolys",
+			"catalogPath": "\\M_PROJECT_M_ACTIVITY",
+			"name": "M_PROJECT_M_ACTIVITY",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 92,
@@ -11052,7 +10742,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{B00C6367-509E-43F7-BF9D-D52DE2C867DA}",
+			"catalogID": "{4050AA57-1283-4434-BC86-38FF2526F452}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -11061,29 +10751,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_LEGEND"
+					"name": "M_PROJECT"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "GEO_POLYS"
+					"name": "M_ACTIVITY"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "LEGENDITEMID",
-			"backwardPathLabel": "LABELID",
+			"forwardPathLabel": "M_ACTIVITY",
+			"backwardPathLabel": "M_PROJECT",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "LEGENDITEMID",
+					"objectKeyName": "PROJECTID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "LABELID",
+					"objectKeyName": "PROJECTID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -11092,89 +10782,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_SymbolGeolines_Legend",
-			"name": "Rel_SymbolGeolines_Legend",
-			"childrenExpanded": false,
-			"datasetType": "esriDTRelationshipClass",
-			"dsId": 93,
-			"versioned": false,
-			"canVersion": false,
-			"configurationKeyword": "",
-			"requiredGeodatabaseClientVersion": "10.0",
-			"changeTracked": false,
-			"replicaTracked": false,
-			"hasOID": false,
-			"hasOID64": false,
-			"oidFieldName": "",
-			"fields": {
-				"fieldArray": []
-			},
-			"indexes": {
-				"indexArray": []
-			},
-			"clsId": "",
-			"extClsId": "",
-			"relationshipClassNames": {
-				"names": []
-			},
-			"aliasName": "",
-			"modelName": "",
-			"hasGlobalID": false,
-			"globalIdFieldName": "",
-			"rasterFieldName": "",
-			"extensionProperties": {
-				"type": "PropertySet",
-				"propertySetItems": []
-			},
-			"controllerMemberships": [],
-			"editorTrackingEnabled": false,
-			"creatorFieldName": "",
-			"createdAtFieldName": "",
-			"lastEditorFieldName": "",
-			"editedAtFieldName": "",
-			"isTimeInUTC": true,
-			"catalogID": "{0E79DFC6-EF0F-48EF-8B54-0AF24A004A43}",
-			"fieldFilteringEnabled": false,
-			"attributeRules": [],
-			"cardinality": "esriRelCardinalityOneToOne",
-			"notification": "esriRelNotificationNone",
-			"isAttributed": false,
-			"isComposite": false,
-			"originClassNames": [
-				{
-					"name": "SYMBOL_GEOLINES"
-				}
-			],
-			"destinationClassNames": [
-				{
-					"name": "P_LEGEND"
-				}
-			],
-			"keyType": "esriRelKeyTypeSingle",
-			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "GEOLINEID",
-			"backwardPathLabel": "LEGENDITEMID",
-			"isReflexive": false,
-			"originClassKeys": [
-				{
-					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "GEOLINEID",
-					"classKeyName": "",
-					"keyRole": "esriRelKeyRoleOriginPrimary"
-				},
-				{
-					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "LEGENDITEMID",
-					"classKeyName": "",
-					"keyRole": "esriRelKeyRoleOriginForeign"
-				}
-			],
-			"relationshipRules": [],
-			"isAttachmentRelationship": false
-		},
-		{
-			"catalogPath": "\\Rel_Source_GeoEvent",
-			"name": "Rel_Source_GeoEvent",
+			"catalogPath": "\\P_SOURCE_CARTOGRAPHIC_POINTS",
+			"name": "P_SOURCE_CARTOGRAPHIC_POINTS",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 94,
@@ -11214,7 +10823,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{7F8D5640-F869-4912-88DA-251A1F541067}",
+			"catalogID": "{8DFE9597-E31A-4726-987E-9FB82CCA7298}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -11228,13 +10837,13 @@
 			],
 			"destinationClassNames": [
 				{
-					"name": "P_GEO_EVENT"
+					"name": "CARTOGRAPHIC_POINTS"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "SOURCEID",
-			"backwardPathLabel": "SOURCEID",
+			"forwardPathLabel": "CARTOGRAPHIC_POINTS",
+			"backwardPathLabel": "P_SOURCE",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
@@ -11254,8 +10863,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Project_Index",
-			"name": "Rel_Project_Index",
+			"catalogPath": "\\P_SOURCE_P_GEO_EVENT",
+			"name": "P_SOURCE_P_GEO_EVENT",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 95,
@@ -11295,38 +10904,38 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{E3FEE67D-662F-41A0-80E9-B49ED253327D}",
+			"catalogID": "{0F554569-3A86-45A2-8A6D-299DE024F8AA}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
-			"cardinality": "esriRelCardinalityOneToOne",
+			"cardinality": "esriRelCardinalityOneToMany",
 			"notification": "esriRelNotificationNone",
 			"isAttributed": false,
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "M_PROJECT"
+					"name": "P_SOURCE"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "P_STUDY_AREA_INDEX"
+					"name": "P_GEO_EVENT"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "PROJECTID",
-			"backwardPathLabel": "TABLE_RELATEDID",
+			"forwardPathLabel": "P_GEO_EVENT",
+			"backwardPathLabel": "P_SOURCE",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "PROJECTID",
+					"objectKeyName": "SOURCEID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "TABLE_RELATEDID",
+					"objectKeyName": "SOURCEID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -11335,8 +10944,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_SubActivity_Index",
-			"name": "Rel_SubActivity_Index",
+			"catalogPath": "\\P_SOURCE_GEO_LINES",
+			"name": "P_SOURCE_GEO_LINES",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 96,
@@ -11376,38 +10985,38 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{B35EA53C-476B-4E03-B0DC-4F756A553F98}",
+			"catalogID": "{1967B708-FF6B-49BB-B627-E0B6191EA2C5}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
-			"cardinality": "esriRelCardinalityOneToOne",
+			"cardinality": "esriRelCardinalityOneToMany",
 			"notification": "esriRelNotificationNone",
 			"isAttributed": false,
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "M_SUB_ACTIVITY"
+					"name": "P_SOURCE"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "P_STUDY_AREA_INDEX"
+					"name": "GEO_LINES"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "S_ACTIVITYID",
-			"backwardPathLabel": "TABLE_RELATEDID",
+			"forwardPathLabel": "GEO_LINES",
+			"backwardPathLabel": "P_SOURCE",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "S_ACTIVITYID",
+					"objectKeyName": "SOURCEID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "TABLE_RELATEDID",
+					"objectKeyName": "SOURCEID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -11416,8 +11025,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Source_Geopolys",
-			"name": "Rel_Source_Geopolys",
+			"catalogPath": "\\P_SOURCE_GEO_POINTS",
+			"name": "P_SOURCE_GEO_POINTS",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 97,
@@ -11457,7 +11066,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{D17EE533-6973-4D34-BACE-D22FD3881FD3}",
+			"catalogID": "{1519BA60-EDCC-483A-A289-CCDDEFF53B63}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -11471,13 +11080,13 @@
 			],
 			"destinationClassNames": [
 				{
-					"name": "GEO_POLYS"
+					"name": "GEO_POINTS"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "SOURCEID",
-			"backwardPathLabel": "SOURCEID",
+			"forwardPathLabel": "GEO_POINTS",
+			"backwardPathLabel": "P_SOURCE",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
@@ -11497,8 +11106,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_GeoEvent_GeoLines",
-			"name": "Rel_GeoEvent_GeoLines",
+			"catalogPath": "\\P_SOURCE_GEO_POLYS",
+			"name": "P_SOURCE_GEO_POLYS",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 98,
@@ -11538,7 +11147,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{6B34ABB9-6CCF-4ED4-A67F-4988998F8E6B}",
+			"catalogID": "{1DCD3230-18EA-4087-85FF-990E1AE28597}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -11547,29 +11156,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_GEO_EVENT"
+					"name": "P_SOURCE"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "GEO_LINES"
+					"name": "GEO_POLYS"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "GEOEVENT_ID",
-			"backwardPathLabel": "GEOEVENT_ID",
+			"forwardPathLabel": "GEO_POLYS",
+			"backwardPathLabel": "P_SOURCE",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "GEOEVENT_ID",
+					"objectKeyName": "SOURCEID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "GEOEVENT_ID",
+					"objectKeyName": "SOURCEID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -11578,8 +11187,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Activity_SubActivity",
-			"name": "Rel_Activity_SubActivity",
+			"catalogPath": "\\P_SOURCE_P_STUDY_AREA",
+			"name": "P_SOURCE_P_STUDY_AREA",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 99,
@@ -11619,38 +11228,38 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{12030204-A090-473B-8570-029EFB21ED0F}",
+			"catalogID": "{28B960A8-C6F6-478A-B016-DCE26B01F5F3}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
-			"cardinality": "esriRelCardinalityOneToMany",
+			"cardinality": "esriRelCardinalityOneToOne",
 			"notification": "esriRelNotificationNone",
 			"isAttributed": false,
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "M_ACTIVITY"
+					"name": "P_SOURCE"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "M_SUB_ACTIVITY"
+					"name": "P_STUDY_AREA"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "M_ACTIVITYID",
-			"backwardPathLabel": "S_ACTIVITYID",
+			"forwardPathLabel": "P_STUDY_AREA",
+			"backwardPathLabel": "P_SOURCE",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "M_ACTIVITYID",
+					"objectKeyName": "STUDY_AREA_ID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "M_ACTIVITYID",
+					"objectKeyName": "STUDY_AREA_ID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -11659,8 +11268,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Legend_CartoPnt",
-			"name": "Rel_Legend_CartoPnt",
+			"catalogPath": "\\P_SOURCE_LABELS",
+			"name": "P_SOURCE_LABELS",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 100,
@@ -11700,7 +11309,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{37D88DD5-100A-45BA-AF0B-09A0F472C984}",
+			"catalogID": "{DF127B3A-ED0C-4DCC-83C5-1800188FA85F}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToMany",
@@ -11709,29 +11318,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_LEGEND"
+					"name": "P_SOURCE"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "CARTOGRAPHIC_POINTS"
+					"name": "LABELS"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "LEGENDITEMID",
-			"backwardPathLabel": "LEGENDITEMID",
+			"forwardPathLabel": "LABELS",
+			"backwardPathLabel": "P_SOURCE",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "LEGENDITEMID",
+					"objectKeyName": "SOURCEID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "POINTID",
+					"objectKeyName": "SOURCEID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -11740,8 +11349,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Source_CartoPoint",
-			"name": "Rel_Source_CartoPoint",
+			"catalogPath": "\\M_PROJECT_P_STUDY_AREA",
+			"name": "M_PROJECT_P_STUDY_AREA",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 101,
@@ -11781,38 +11390,38 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{1298A251-7DDF-453F-860C-027D54A7AE7B}",
+			"catalogID": "{723072C9-2F9E-4A84-9645-BEFB8931D776}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
-			"cardinality": "esriRelCardinalityOneToMany",
+			"cardinality": "esriRelCardinalityOneToOne",
 			"notification": "esriRelNotificationNone",
 			"isAttributed": false,
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_SOURCE"
+					"name": "M_PROJECT"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "CARTOGRAPHIC_POINTS"
+					"name": "P_STUDY_AREA"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "SOURCEID",
-			"backwardPathLabel": "SOURCEID",
+			"forwardPathLabel": "P_STUDY_AREA",
+			"backwardPathLabel": "M_PROJECT",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "SOURCEID",
+					"objectKeyName": "STUDY_AREA_ID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "SOURCEID",
+					"objectKeyName": "STUDY_AREA_ID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -11821,8 +11430,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_SymbolGeopoint_Legend",
-			"name": "Rel_SymbolGeopoint_Legend",
+			"catalogPath": "\\M_ACTIVITY_P_STUDY_AREA",
+			"name": "M_ACTIVITY_P_STUDY_AREA",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 102,
@@ -11862,7 +11471,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{A0A0D5AC-671C-4936-9DDB-73854FCF7264}",
+			"catalogID": "{D6D1F25F-4FB5-4921-A2F0-D464E605058F}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToOne",
@@ -11871,29 +11480,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "SYMBOL_GEOPOINTS"
+					"name": "M_ACTIVITY"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "P_LEGEND"
+					"name": "P_STUDY_AREA"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "GEOPOINTID",
-			"backwardPathLabel": "LEGENDITEMID",
+			"forwardPathLabel": "P_STUDY_AREA",
+			"backwardPathLabel": "M_ACTIVITY",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "GEOPOINTID",
+					"objectKeyName": "STUDY_AREA_ID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "LEGENDITEMID",
+					"objectKeyName": "STUDY_AREA_ID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -11902,8 +11511,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Activity_Index",
-			"name": "Rel_Activity_Index",
+			"catalogPath": "\\M_SUB_ACTIVITY_P_STUDY_AREA",
+			"name": "M_SUB_ACTIVITY_P_STUDY_AREA",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 103,
@@ -11943,7 +11552,7 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{AD1817D5-3B00-429D-8BBD-E877C0297969}",
+			"catalogID": "{2459E6C8-C6AA-435D-ABEB-8A53D8AF319E}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
 			"cardinality": "esriRelCardinalityOneToOne",
@@ -11952,29 +11561,29 @@
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "M_ACTIVITY"
+					"name": "M_SUB_ACTIVITY"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "P_STUDY_AREA_INDEX"
+					"name": "P_STUDY_AREA"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "M_ACTIVITYID",
-			"backwardPathLabel": "TABLE_RELATEDID",
+			"forwardPathLabel": "P_STUDY_AREA",
+			"backwardPathLabel": "M_SUB_ACTIVITY",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "M_ACTIVITYID",
+					"objectKeyName": "STUDY_AREA_ID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "TABLE_RELATEDID",
+					"objectKeyName": "STUDY_AREA_ID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -11983,8 +11592,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Legend_Geolines",
-			"name": "Rel_Legend_Geolines",
+			"catalogPath": "\\SYMBOL_GEOLINES_P_LEGEND",
+			"name": "SYMBOL_GEOLINES_P_LEGEND",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 104,
@@ -12024,38 +11633,38 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{C291A42C-A2FD-4C27-9A48-FF6DCC4C2B69}",
+			"catalogID": "{F0FEA3DC-E0A9-4FE1-9DDB-9FFE8EF12EAA}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
-			"cardinality": "esriRelCardinalityOneToMany",
+			"cardinality": "esriRelCardinalityOneToOne",
 			"notification": "esriRelNotificationNone",
 			"isAttributed": false,
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "P_LEGEND"
+					"name": "SYMBOL_GEOLINES"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "GEO_LINES"
+					"name": "P_LEGEND"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "LEGENDITEMID",
-			"backwardPathLabel": "GEOLINEID",
+			"forwardPathLabel": "P_LEGEND",
+			"backwardPathLabel": "SYMBOL_GEOLINES",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "LEGENDITEMID",
+					"objectKeyName": "GEOLINEID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "GEOLINEID",
+					"objectKeyName": "LEGENDITEMID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
@@ -12064,8 +11673,8 @@
 			"isAttachmentRelationship": false
 		},
 		{
-			"catalogPath": "\\Rel_Project_Activity",
-			"name": "Rel_Project_Activity",
+			"catalogPath": "\\SYMBOL_GEOPOINTS_P_LEGEND",
+			"name": "SYMBOL_GEOPOINTS_P_LEGEND",
 			"childrenExpanded": false,
 			"datasetType": "esriDTRelationshipClass",
 			"dsId": 105,
@@ -12105,38 +11714,38 @@
 			"lastEditorFieldName": "",
 			"editedAtFieldName": "",
 			"isTimeInUTC": true,
-			"catalogID": "{4B0C6BB4-3A8A-4092-B160-AAF1AF9203C2}",
+			"catalogID": "{E88A6EC2-295B-46C0-A6C7-143872999CD7}",
 			"fieldFilteringEnabled": false,
 			"attributeRules": [],
-			"cardinality": "esriRelCardinalityOneToMany",
+			"cardinality": "esriRelCardinalityOneToOne",
 			"notification": "esriRelNotificationNone",
 			"isAttributed": false,
 			"isComposite": false,
 			"originClassNames": [
 				{
-					"name": "M_PROJECT"
+					"name": "SYMBOL_GEOPOINTS"
 				}
 			],
 			"destinationClassNames": [
 				{
-					"name": "M_ACTIVITY"
+					"name": "P_LEGEND"
 				}
 			],
 			"keyType": "esriRelKeyTypeSingle",
 			"classKey": "esriRelClassKeyUndefined",
-			"forwardPathLabel": "PROJECTID",
-			"backwardPathLabel": "M_ACTIVITYID",
+			"forwardPathLabel": "P_LEGEND",
+			"backwardPathLabel": "SYMBOL_GEOPOINTS",
 			"isReflexive": false,
 			"originClassKeys": [
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "PROJECTID",
+					"objectKeyName": "GEOPOINTID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginPrimary"
 				},
 				{
 					"datasetType": "RelationshipClassKey",
-					"objectKeyName": "PROJECTID",
+					"objectKeyName": "LEGENDITEMID",
 					"classKeyName": "",
 					"keyRole": "esriRelKeyRoleOriginForeign"
 				}
